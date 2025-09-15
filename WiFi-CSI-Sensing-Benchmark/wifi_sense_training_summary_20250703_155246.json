@@ -1,0 +1,140 @@
+{
+  "training_completed": "2025-07-03T15:52:46.599513",
+  "total_models": 9,
+  "results": {
+    "UT_HAR_data_ResNet18": {
+      "dataset": "UT_HAR_data",
+      "model": "ResNet18",
+      "train_accuracy": 99.04233870967742,
+      "test_accuracy": 29.417670682730925,
+      "commercial_ready": false,
+      "timestamp": "20250702_144743"
+    },
+    "UT_HAR_data_CNN+GRU": {
+      "dataset": "UT_HAR_data",
+      "model": "CNN+GRU",
+      "train_accuracy": 93.97681451612904,
+      "test_accuracy": 90.66265060240964,
+      "commercial_ready": true,
+      "timestamp": "20250702_145842"
+    },
+    "NTU-Fi_HAR_ResNet18": {
+      "dataset": "NTU-Fi_HAR",
+      "model": "ResNet18",
+      "train_accuracy": 92.3076923076923,
+      "test_accuracy": 99.24242424242425,
+      "commercial_ready": true,
+      "timestamp": "20250702_150021"
+    },
+    "NTU-Fi_HAR_CNN+GRU": {
+      "dataset": "NTU-Fi_HAR",
+      "model": "CNN+GRU",
+      "train_accuracy": 85.68376068376068,
+      "test_accuracy": 84.0909090909091,
+      "commercial_ready": false,
+      "timestamp": "20250702_150806"
+    },
+    "NTU-Fi_HAR_LSTM": {
+      "dataset": "NTU-Fi_HAR",
+      "model": "LSTM",
+      "train_accuracy": 85.68376068376068,
+      "test_accuracy": 89.39393939393939,
+      "commercial_ready": false,
+      "timestamp": "20250702_150818"
+    },
+    "NTU-Fi-HumanID_ResNet18": {
+      "dataset": "NTU-Fi-HumanID",
+      "model": "ResNet18",
+      "train_accuracy": 86.99633699633699,
+      "test_accuracy": 83.33333333333333,
+      "commercial_ready": false,
+      "timestamp": "20250702_151008"
+    },
+    "NTU-Fi-HumanID_CNN+GRU": {
+      "dataset": "NTU-Fi-HumanID",
+      "model": "CNN+GRU",
+      "train_accuracy": 81.13553113553114,
+      "test_accuracy": 74.82993197278911,
+      "commercial_ready": false,
+      "timestamp": "20250702_151752"
+    },
+    "Widar_ResNet18": {
+      "dataset": "Widar",
+      "model": "ResNet18",
+      "train_accuracy": 99.23838973830384,
+      "test_accuracy": 64.43960577584231,
+      "commercial_ready": false,
+      "timestamp": "20250703_081333"
+    },
+    "Widar_CNN+GRU": {
+      "dataset": "Widar",
+      "model": "CNN+GRU",
+      "train_accuracy": 64.2386760579511,
+      "test_accuracy": 62.94980517992207,
+      "commercial_ready": false,
+      "timestamp": "20250703_155246"
+    }
+  },
+  "commercial_ready_models": [
+    "UT_HAR_data_CNN+GRU",
+    "NTU-Fi_HAR_ResNet18"
+  ],
+  "dataset_summary": {
+    "UT_HAR_data": {
+      "description": "Human Activity Recognition (7 activities)",
+      "activities": [
+        "fall",
+        "lie",
+        "pickup",
+        "run",
+        "sit",
+        "stand",
+        "walk"
+      ],
+      "commercial_use": "Elderly care, smart homes, fall detection"
+    },
+    "NTU-Fi_HAR": {
+      "description": "Human Activity Recognition (6 activities)",
+      "activities": [
+        "box",
+        "circle",
+        "clean",
+        "fall",
+        "run",
+        "walk"
+      ],
+      "commercial_use": "Activity monitoring, exercise tracking"
+    },
+    "NTU-Fi-HumanID": {
+      "description": "Human Identification (14 people)",
+      "activities": [
+        "person_001",
+        "person_002",
+        "person_003",
+        "person_004",
+        "person_005",
+        "person_006",
+        "person_007",
+        "person_008",
+        "person_009",
+        "person_010",
+        "person_011",
+        "person_012",
+        "person_013",
+        "person_014"
+      ],
+      "commercial_use": "Security, access control, personalization"
+    },
+    "Widar": {
+      "description": "Gesture Recognition (22 gestures)",
+      "activities": [
+        "Push&Pull",
+        "Sweep",
+        "Clap",
+        "Slide",
+        "Various drawing gestures"
+      ],
+      "commercial_use": "Smart home control, gesture interfaces"
+    }
+  }
+}

@@ -1,0 +1,936 @@
+2025-07-06 19:14:25,079 - __main__ - INFO - 🔄 Loading model from wifi_sense_NTU-Fi_HAR_ResNet18_20250702_150021.pth
+2025-07-06 19:14:25,079 - __main__ - INFO - 🔍 MODEL FILE ANALYSIS:
+2025-07-06 19:14:25,079 - __main__ - INFO -    File path: wifi_sense_NTU-Fi_HAR_ResNet18_20250702_150021.pth
+2025-07-06 19:14:25,079 - __main__ - INFO -    File size: 42.75 MB
+2025-07-06 19:14:25,079 - __main__ - INFO -    File exists: True
+2025-07-06 19:14:25,079 - __main__ - INFO - 🔄 Initializing model architecture...
+2025-07-06 19:14:25,104 - __main__ - INFO - 🔍 MODEL ARCHITECTURE:
+2025-07-06 19:14:25,104 - __main__ - INFO -    Model class: NTU_Fi_ResNet
+2025-07-06 19:14:25,104 - __main__ - INFO -    Number of classes: 6
+2025-07-06 19:14:25,104 - __main__ - INFO -    Activity names: ['box', 'circle', 'clean', 'fall', 'run', 'walk']
+2025-07-06 19:14:25,104 - __main__ - INFO -    Total parameters: 11,184,218
+2025-07-06 19:14:25,104 - __main__ - INFO -    Trainable parameters: 11,184,218
+2025-07-06 19:14:25,104 - __main__ - INFO - 🔄 Loading checkpoint...
+2025-07-06 19:14:25,146 - __main__ - INFO - 🔍 CHECKPOINT ANALYSIS:
+2025-07-06 19:14:25,146 - __main__ - INFO -    Checkpoint type: <class 'dict'>
+2025-07-06 19:14:25,146 - __main__ - INFO -    Checkpoint keys: ['model_state_dict', 'epoch', 'train_accuracy', 'test_accuracy', 'train_loss', 'test_loss', 'dataset', 'model_architecture', 'activities', 'commercial_ready', 'timestamp']
+2025-07-06 19:14:25,146 - __main__ - INFO -    Stored epoch: 9
+2025-07-06 19:14:25,146 - __main__ - INFO -    State dict layers: 129
+2025-07-06 19:14:25,146 - __main__ - INFO -    conv1.weight: shape=torch.Size([64, 3, 7, 7])
+2025-07-06 19:14:25,155 - __main__ - INFO -      stats: min=-0.105964, max=0.100484, mean=-0.001615, std=0.048306
+2025-07-06 19:14:25,155 - __main__ - INFO -    fc.weight: shape=torch.Size([6, 512])
+2025-07-06 19:14:25,155 - __main__ - INFO -      stats: min=-0.068262, max=0.048063, mean=0.000073, std=0.023524
+2025-07-06 19:14:25,155 - __main__ - INFO -    fc.bias: shape=torch.Size([6])
+2025-07-06 19:14:25,155 - __main__ - INFO -      stats: min=-0.039221, max=0.039393, mean=-0.003896, std=0.030766
+2025-07-06 19:14:25,193 - __main__ - INFO -    All weights analysis:
+2025-07-06 19:14:25,193 - __main__ - INFO -      Total weights: 11,193,838
+2025-07-06 19:14:25,193 - __main__ - INFO -      Min/Max: -3.278777/45.000000
+2025-07-06 19:14:25,193 - __main__ - INFO -      Mean/Std: 0.000288/0.073824
+2025-07-06 19:14:25,193 - __main__ - INFO -      Zero weights: 0 (0.00%)
+2025-07-06 19:14:25,193 - __main__ - INFO - 🔄 Loading state dict...
+2025-07-06 19:14:25,197 - __main__ - INFO - ✅ Loaded from 'model_state_dict' (strict=True)
+2025-07-06 19:14:25,197 - __main__ - INFO - 🔄 Moving model to device: cpu
+2025-07-06 19:14:25,199 - __main__ - INFO - 🔧 Adding compatibility aliases...
+2025-07-06 19:14:25,199 - __main__ - INFO -    Added bn1 -> batch_norm1 alias
+2025-07-06 19:14:25,199 - __main__ - INFO - 🔍 POST-LOADING ANALYSIS:
+2025-07-06 19:14:25,199 - __main__ - INFO -    First conv layer: shape=torch.Size([64, 3, 7, 7])
+2025-07-06 19:14:25,199 - __main__ - INFO -      stats: min=-0.105964, max=0.100484, mean=-0.001615, std=0.048306
+2025-07-06 19:14:25,199 - __main__ - INFO -    Final FC layer: shape=torch.Size([6, 512])
+2025-07-06 19:14:25,199 - __main__ - INFO -      stats: min=-0.068262, max=0.048063, mean=0.000073, std=0.023524
+2025-07-06 19:14:25,199 - __main__ - INFO -    Actual model attributes:
+2025-07-06 19:14:25,199 - __main__ - INFO -      batch_norm1: torch.Size([64])
+2025-07-06 19:14:25,199 - __main__ - INFO -      bn1: torch.Size([64])
+2025-07-06 19:14:25,199 - __main__ - INFO -      conv1: torch.Size([64, 3, 7, 7])
+2025-07-06 19:14:25,199 - __main__ - INFO -      fc: torch.Size([6, 512])
+2025-07-06 19:14:25,199 - __main__ - INFO - 🔄 Testing forward pass with dummy data...
+2025-07-06 19:14:25,217 - __main__ - INFO -    Dummy test results:
+2025-07-06 19:14:25,217 - __main__ - INFO -      Input shape: torch.Size([1, 3, 114, 500])
+2025-07-06 19:14:25,217 - __main__ - INFO -      Output shape: torch.Size([1, 6])
+2025-07-06 19:14:25,218 - __main__ - INFO -      Raw logits: ['-2.2705', '-3.0990', '6.9631', '-0.8127', '2.0988', '-6.4786']
+2025-07-06 19:14:25,218 - __main__ - INFO -      Probabilities: ['0.0001', '0.0000', '0.9918', '0.0004', '0.0077', '0.0000']
+2025-07-06 19:14:25,218 - __main__ - INFO -      Predicted class: 2 (clean)
+2025-07-06 19:14:25,219 - __main__ - INFO -      Probability std: 0.404237
+2025-07-06 19:14:25,219 - __main__ - INFO -      Probability range: 0.991788
+2025-07-06 19:14:25,219 - __main__ - INFO - ✅ Dummy probabilities look reasonable (std: 0.404237)
+2025-07-06 19:14:25,219 - __main__ - INFO - ✅ Model loaded successfully on cpu
+2025-07-06 19:14:25,219 - __main__ - INFO - 📈 Model parameters: 11,184,218
+🚀 WiFi-CSI High-Accuracy Inference Server with Enhanced Debugging
+======================================================================
+Model: wifi_sense_NTU-Fi_HAR_ResNet18_20250702_150021.pth
+Device: cpu
+Activities: ['box', 'circle', 'clean', 'fall', 'run', 'walk']
+======================================================================
+✅ Model loaded successfully!
+🌐 Starting server on http://0.0.0.0:5001
+
+📡 ESP32 Endpoints:
+   POST /api/v1/inference        - Main inference endpoint
+   POST /api/v1/devices/register - Device registration
+   POST /api/v1/devices/heartbeat - Device heartbeat
+
+🔍 Monitoring Endpoints:
+   GET  /                         - Server status
+   GET  /api/v1/health           - Health check
+
+🧪 Debug Endpoints:
+   POST /api/v1/debug/test       - Test inference with custom data
+
+🔧 Debug Features Enabled:
+   • Comprehensive input data analysis
+   • Model state monitoring every 5th inference
+   • Layer-by-layer forward pass tracking
+   • Suspicious prediction detection
+   • Model weight analysis
+======================================================================
+ * Serving Flask app 'wifi_sense_inference_server'
+ * Debug mode: off
+2025-07-06 19:14:25,229 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.29.165:5001
+2025-07-06 19:14:25,229 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-07-06 19:14:28,797 - __main__ - INFO - Received CSI data from device 588C81420A2C: 2048 samples
+2025-07-06 19:14:28,797 - __main__ - INFO - 🔍 RAW DATA ANALYSIS:
+2025-07-06 19:14:28,798 - __main__ - INFO -    Input type: <class 'list'>
+2025-07-06 19:14:28,798 - __main__ - INFO -    Input length: 2048
+2025-07-06 19:14:28,799 - __main__ - INFO -    Raw data stats: min=0.000, max=41.881, mean=21.172, std=10.852
+2025-07-06 19:14:28,799 - __main__ - INFO -    Raw data sample (first 10): [0.0, 0.0, 0.0, 0.0, 3.0, 4.123106002807617, 19.41649055480957, 18.86795997619629, 19.723079681396484, 20.59126091003418]
+2025-07-06 19:14:28,799 - __main__ - INFO -    Non-zero values: 1788/2048 (87.3%)
+2025-07-06 19:14:28,800 - __main__ - INFO - 🔍 PADDING: Added 168952 zeros to reach expected size 171000
+2025-07-06 19:14:28,800 - __main__ - INFO - 🔍 RESHAPE: Successfully reshaped to (1, 3, 114, 500)
+2025-07-06 19:14:28,801 - __main__ - INFO - 🔍 PRE-NORM STATS: min=0.000, max=41.881, mean=0.254, std=2.591
+2025-07-06 19:14:28,802 - __main__ - INFO - 🔧 ESP32-ADAPTED NORMALIZATION: (x - 22.0) / 11.0
+2025-07-06 19:14:28,803 - __main__ - INFO - 🔍 POST-NORM STATS: min=-2.000, max=1.807, mean=-1.977, std=0.236
+2025-07-06 19:14:28,806 - __main__ - INFO - 🔍 FINAL TENSOR:
+2025-07-06 19:14:28,806 - __main__ - INFO -    Shape: torch.Size([1, 3, 114, 500])
+2025-07-06 19:14:28,806 - __main__ - INFO -    Device: cpu
+2025-07-06 19:14:28,807 - __main__ - INFO -    Dtype: torch.float32
+2025-07-06 19:14:28,809 - __main__ - INFO -    Contains NaN: False
+2025-07-06 19:14:28,811 - __main__ - INFO -    Contains Inf: False
+2025-07-06 19:14:28,811 - __main__ - INFO -    Min/Max/Mean: -2.000/1.807/-1.977
+2025-07-06 19:14:28,811 - __main__ - INFO - 🔍 MODEL STATE ANALYSIS:
+2025-07-06 19:14:28,811 - __main__ - INFO -    Model training mode: False
+2025-07-06 19:14:28,812 - __main__ - INFO -    Model device: cpu
+2025-07-06 19:14:28,812 - __main__ - INFO -    Number of parameters: 11184218
+2025-07-06 19:14:28,812 - __main__ - INFO -    First conv layer weights shape: torch.Size([64, 3, 7, 7])
+2025-07-06 19:14:28,812 - __main__ - INFO -    First conv weights stats: min=-0.105964, max=0.100484, mean=-0.001615
+2025-07-06 19:14:28,812 - __main__ - INFO -    First conv weights std: 0.048306
+2025-07-06 19:14:28,812 - __main__ - INFO -    Final FC layer weights shape: torch.Size([6, 512])
+2025-07-06 19:14:28,812 - __main__ - INFO -    Final FC weights stats: min=-0.068262, max=0.048063, mean=0.000073
+2025-07-06 19:14:28,812 - __main__ - INFO - 🔍 MODEL INPUT ANALYSIS:
+2025-07-06 19:14:28,812 - __main__ - INFO -    Input tensor shape: torch.Size([1, 3, 114, 500])
+2025-07-06 19:14:28,812 - __main__ - INFO -    Input tensor device: cpu
+2025-07-06 19:14:28,813 - __main__ - INFO -    Input tensor stats: min=-2.000, max=1.807, mean=-1.977
+2025-07-06 19:14:28,813 - __main__ - INFO - 🔍 FORWARD PASS ANALYSIS:
+2025-07-06 19:14:28,814 - __main__ - INFO -    Input shape: torch.Size([1, 3, 114, 500]), stats: min=-2.000, max=1.807, mean=-1.977
+2025-07-06 19:14:28,822 - __main__ - INFO -    Model forward pass completed
+2025-07-06 19:14:28,822 - __main__ - INFO -    Raw logits: shape=torch.Size([1, 6]), values=[0.8863017559051514, 1.3831336498260498, 1.2851206064224243, -0.9679497480392456, -1.1614521741867065, -4.346266269683838]
+2025-07-06 19:14:28,822 - __main__ - INFO -    Probabilities: [0.22601400315761566, 0.37145543098449707, 0.3367752730846405, 0.03538703918457031, 0.029161319136619568, 0.0012068687938153744]
+2025-07-06 19:14:28,823 - __main__ - INFO - 🔍 PREDICTION ANALYSIS:
+2025-07-06 19:14:28,823 - __main__ - INFO -    Predicted class: 1 (circle)
+2025-07-06 19:14:28,823 - __main__ - INFO -    Confidence: 0.371455
+2025-07-06 19:14:28,823 - __main__ - INFO -    All probabilities: {'box': 0.22601400315761566, 'circle': 0.37145543098449707, 'clean': 0.3367752730846405, 'fall': 0.03538703918457031, 'run': 0.029161319136619568, 'walk': 0.0012068687938153744}
+2025-07-06 19:14:28,823 - __main__ - INFO -    Probability distribution analysis:
+2025-07-06 19:14:28,823 - __main__ - INFO -      Standard deviation: 0.151612
+2025-07-06 19:14:28,823 - __main__ - INFO -      Range (max-min): 0.370249
+2025-07-06 19:14:28,823 - __main__ - INFO -      Entropy: 1.299942
+2025-07-06 19:14:28,823 - __main__ - INFO - 🎯 INFERENCE #1: circle (confidence: 0.371, std: 0.1516)
+2025-07-06 19:14:28,824 - werkzeug - INFO - 192.168.29.131 - - [06/Jul/2025 19:14:28] "POST /api/v1/inference HTTP/1.1" 200 -
+2025-07-06 19:14:37,378 - werkzeug - INFO - 127.0.0.1 - - [06/Jul/2025 19:14:37] "GET /api/v1/health HTTP/1.1" 200 -
+2025-07-06 19:14:41,511 - __main__ - INFO - Received CSI data from device 588C81420A2C: 2048 samples
+2025-07-06 19:14:41,511 - __main__ - INFO - 🔍 RAW DATA ANALYSIS:
+2025-07-06 19:14:41,511 - __main__ - INFO -    Input type: <class 'list'>
+2025-07-06 19:14:41,511 - __main__ - INFO -    Input length: 2048
+2025-07-06 19:14:41,512 - __main__ - INFO -    Raw data stats: min=0.000, max=42.379, mean=21.711, std=10.943
+2025-07-06 19:14:41,512 - __main__ - INFO -    Raw data sample (first 10): [0.0, 0.0, 0.0, 0.0, 17.464250564575195, 13.416410446166992, 13.0, 14.764820098876953, 18.78829002380371, 21.5870304107666]
+2025-07-06 19:14:41,512 - __main__ - INFO -    Non-zero values: 1788/2048 (87.3%)
+2025-07-06 19:14:41,512 - __main__ - INFO - 🔍 PADDING: Added 168952 zeros to reach expected size 171000
+2025-07-06 19:14:41,512 - __main__ - INFO - 🔍 RESHAPE: Successfully reshaped to (1, 3, 114, 500)
+2025-07-06 19:14:41,513 - __main__ - INFO - 🔍 PRE-NORM STATS: min=0.000, max=42.379, mean=0.260, std=2.648
+2025-07-06 19:14:41,514 - __main__ - INFO - 🔧 ESP32-ADAPTED NORMALIZATION: (x - 22.0) / 11.0
+2025-07-06 19:14:41,515 - __main__ - INFO - 🔍 POST-NORM STATS: min=-2.000, max=1.853, mean=-1.976, std=0.241
+2025-07-06 19:14:41,515 - __main__ - INFO - 🔍 FINAL TENSOR:
+2025-07-06 19:14:41,515 - __main__ - INFO -    Shape: torch.Size([1, 3, 114, 500])
+2025-07-06 19:14:41,515 - __main__ - INFO -    Device: cpu
+2025-07-06 19:14:41,515 - __main__ - INFO -    Dtype: torch.float32
+2025-07-06 19:14:41,516 - __main__ - INFO -    Contains NaN: False
+2025-07-06 19:14:41,517 - __main__ - INFO -    Contains Inf: False
+2025-07-06 19:14:41,518 - __main__ - INFO -    Min/Max/Mean: -2.000/1.853/-1.976
+2025-07-06 19:14:41,519 - __main__ - INFO - 🔍 MODEL INPUT ANALYSIS:
+2025-07-06 19:14:41,519 - __main__ - INFO -    Input tensor shape: torch.Size([1, 3, 114, 500])
+2025-07-06 19:14:41,519 - __main__ - INFO -    Input tensor device: cpu
+2025-07-06 19:14:41,519 - __main__ - INFO -    Input tensor stats: min=-2.000, max=1.853, mean=-1.976
+2025-07-06 19:14:41,520 - __main__ - INFO - 🔍 FORWARD PASS ANALYSIS:
+2025-07-06 19:14:41,520 - __main__ - INFO -    Input shape: torch.Size([1, 3, 114, 500]), stats: min=-2.000, max=1.853, mean=-1.976
+2025-07-06 19:14:41,529 - __main__ - INFO -    Model forward pass completed
+2025-07-06 19:14:41,530 - __main__ - INFO -    Raw logits: shape=torch.Size([1, 6]), values=[0.8738866448402405, 1.3653783798217773, 1.3143603801727295, -0.9679364562034607, -1.1482962369918823, -4.355870246887207]
+2025-07-06 19:14:41,530 - __main__ - INFO -    Probabilities: [0.22299301624298096, 0.3645385205745697, 0.3464069664478302, 0.03535066917538643, 0.029516737908124924, 0.001194089069031179]
+2025-07-06 19:14:41,530 - __main__ - INFO - 🔍 PREDICTION ANALYSIS:
+2025-07-06 19:14:41,530 - __main__ - INFO -    Predicted class: 1 (circle)
+2025-07-06 19:14:41,530 - __main__ - INFO -    Confidence: 0.364539
+2025-07-06 19:14:41,531 - __main__ - INFO -    All probabilities: {'box': 0.22299301624298096, 'circle': 0.3645385205745697, 'clean': 0.3464069664478302, 'fall': 0.03535066917538643, 'run': 0.029516737908124924, 'walk': 0.001194089069031179}
+2025-07-06 19:14:41,531 - __main__ - INFO -    Probability distribution analysis:
+2025-07-06 19:14:41,531 - __main__ - INFO -      Standard deviation: 0.151695
+2025-07-06 19:14:41,531 - __main__ - INFO -      Range (max-min): 0.363344
+2025-07-06 19:14:41,531 - __main__ - INFO -      Entropy: 1.299907
+2025-07-06 19:14:41,532 - __main__ - INFO - 🎯 INFERENCE #2: circle (confidence: 0.365, std: 0.1517)
+2025-07-06 19:14:41,532 - werkzeug - INFO - 192.168.29.131 - - [06/Jul/2025 19:14:41] "POST /api/v1/inference HTTP/1.1" 200 -
+2025-07-06 19:14:53,176 - __main__ - INFO - Received CSI data from device walking_test: 2048 samples
+2025-07-06 19:14:53,176 - __main__ - INFO - 🔍 RAW DATA ANALYSIS:
+2025-07-06 19:14:53,176 - __main__ - INFO -    Input type: <class 'list'>
+2025-07-06 19:14:53,177 - __main__ - INFO -    Input length: 2048
+2025-07-06 19:14:53,177 - __main__ - INFO -    Raw data stats: min=0.000, max=47.462, mean=21.511, std=7.108
+2025-07-06 19:14:53,177 - __main__ - INFO -    Raw data sample (first 10): [19.832033157348633, 20.864246368408203, 17.9703426361084, 25.963119506835938, 21.511154174804688, 25.729232788085938, 25.009376525878906, 33.4451904296875, 30.373899459838867, 21.065317153930664]
+2025-07-06 19:14:53,177 - __main__ - INFO -    Non-zero values: 2047/2048 (100.0%)
+2025-07-06 19:14:53,177 - __main__ - INFO - 🔍 PADDING: Added 168952 zeros to reach expected size 171000
+2025-07-06 19:14:53,177 - __main__ - INFO - 🔍 RESHAPE: Successfully reshaped to (1, 3, 114, 500)
+2025-07-06 19:14:53,177 - __main__ - INFO - 🔍 PRE-NORM STATS: min=0.000, max=47.462, mean=0.258, std=2.466
+2025-07-06 19:14:53,178 - __main__ - INFO - 🔧 ESP32-ADAPTED NORMALIZATION: (x - 22.0) / 11.0
+2025-07-06 19:14:53,178 - __main__ - INFO - 🔍 POST-NORM STATS: min=-2.000, max=2.315, mean=-1.977, std=0.224
+2025-07-06 19:14:53,178 - __main__ - INFO - 🔍 FINAL TENSOR:
+2025-07-06 19:14:53,178 - __main__ - INFO -    Shape: torch.Size([1, 3, 114, 500])
+2025-07-06 19:14:53,178 - __main__ - INFO -    Device: cpu
+2025-07-06 19:14:53,178 - __main__ - INFO -    Dtype: torch.float32
+2025-07-06 19:14:53,178 - __main__ - INFO -    Contains NaN: False
+2025-07-06 19:14:53,178 - __main__ - INFO -    Contains Inf: False
+2025-07-06 19:14:53,178 - __main__ - INFO -    Min/Max/Mean: -2.000/2.315/-1.977
+2025-07-06 19:14:53,179 - __main__ - INFO - 🔍 MODEL INPUT ANALYSIS:
+2025-07-06 19:14:53,179 - __main__ - INFO -    Input tensor shape: torch.Size([1, 3, 114, 500])
+2025-07-06 19:14:53,179 - __main__ - INFO -    Input tensor device: cpu
+2025-07-06 19:14:53,179 - __main__ - INFO -    Input tensor stats: min=-2.000, max=2.315, mean=-1.977
+2025-07-06 19:14:53,179 - __main__ - INFO - 🔍 FORWARD PASS ANALYSIS:
+2025-07-06 19:14:53,179 - __main__ - INFO -    Input shape: torch.Size([1, 3, 114, 500]), stats: min=-2.000, max=2.315, mean=-1.977
+2025-07-06 19:14:53,182 - __main__ - INFO -    Model forward pass completed
+2025-07-06 19:14:53,182 - __main__ - INFO -    Raw logits: shape=torch.Size([1, 6]), values=[0.8762569427490234, 1.395254135131836, 1.2849183082580566, -0.9776722192764282, -1.1602396965026855, -4.353104591369629]
+2025-07-06 19:14:53,182 - __main__ - INFO -    Probabilities: [0.22333359718322754, 0.3752767741680145, 0.3360728621482849, 0.03497863933444023, 0.02914169616997242, 0.0011963857105001807]
+2025-07-06 19:14:53,182 - __main__ - INFO - 🔍 PREDICTION ANALYSIS:
+2025-07-06 19:14:53,182 - __main__ - INFO -    Predicted class: 1 (circle)
+2025-07-06 19:14:53,182 - __main__ - INFO -    Confidence: 0.375277
+2025-07-06 19:14:53,182 - __main__ - INFO -    All probabilities: {'box': 0.22333359718322754, 'circle': 0.3752767741680145, 'clean': 0.3360728621482849, 'fall': 0.03497863933444023, 'run': 0.02914169616997242, 'walk': 0.0011963857105001807}
+2025-07-06 19:14:53,182 - __main__ - INFO -    Probability distribution analysis:
+2025-07-06 19:14:53,182 - __main__ - INFO -      Standard deviation: 0.152241
+2025-07-06 19:14:53,182 - __main__ - INFO -      Range (max-min): 0.374080
+2025-07-06 19:14:53,182 - __main__ - INFO -      Entropy: 1.297432
+2025-07-06 19:14:53,182 - __main__ - INFO - 🎯 INFERENCE #3: circle (confidence: 0.375, std: 0.1522)
+2025-07-06 19:14:53,183 - werkzeug - INFO - 127.0.0.1 - - [06/Jul/2025 19:14:53] "POST /api/v1/inference HTTP/1.1" 200 -
+2025-07-06 19:15:02,782 - __main__ - INFO - Received CSI data from device 588C81420A2C: 2048 samples
+2025-07-06 19:15:02,782 - __main__ - INFO - 🔍 RAW DATA ANALYSIS:
+2025-07-06 19:15:02,782 - __main__ - INFO -    Input type: <class 'list'>
+2025-07-06 19:15:02,782 - __main__ - INFO -    Input length: 2048
+2025-07-06 19:15:02,782 - __main__ - INFO -    Raw data stats: min=0.000, max=43.566, mean=20.982, std=10.516
+2025-07-06 19:15:02,782 - __main__ - INFO -    Raw data sample (first 10): [0.0, 0.0, 0.0, 0.0, 18.248289108276367, 23.1948299407959, 21.213199615478516, 20.8806095123291, 18.384780883789062, 24.698179244995117]
+2025-07-06 19:15:02,782 - __main__ - INFO -    Non-zero values: 1786/2048 (87.2%)
+2025-07-06 19:15:02,783 - __main__ - INFO - 🔍 PADDING: Added 168952 zeros to reach expected size 171000
+2025-07-06 19:15:02,783 - __main__ - INFO - 🔍 RESHAPE: Successfully reshaped to (1, 3, 114, 500)
+2025-07-06 19:15:02,783 - __main__ - INFO - 🔍 PRE-NORM STATS: min=0.000, max=43.566, mean=0.251, std=2.556
+2025-07-06 19:15:02,784 - __main__ - INFO - 🔧 ESP32-ADAPTED NORMALIZATION: (x - 22.0) / 11.0
+2025-07-06 19:15:02,784 - __main__ - INFO - 🔍 POST-NORM STATS: min=-2.000, max=1.961, mean=-1.977, std=0.232
+2025-07-06 19:15:02,784 - __main__ - INFO - 🔍 FINAL TENSOR:
+2025-07-06 19:15:02,784 - __main__ - INFO -    Shape: torch.Size([1, 3, 114, 500])
+2025-07-06 19:15:02,784 - __main__ - INFO -    Device: cpu
+2025-07-06 19:15:02,784 - __main__ - INFO -    Dtype: torch.float32
+2025-07-06 19:15:02,785 - __main__ - INFO -    Contains NaN: False
+2025-07-06 19:15:02,785 - __main__ - INFO -    Contains Inf: False
+2025-07-06 19:15:02,785 - __main__ - INFO -    Min/Max/Mean: -2.000/1.961/-1.977
+2025-07-06 19:15:02,785 - __main__ - INFO - 🔍 MODEL INPUT ANALYSIS:
+2025-07-06 19:15:02,785 - __main__ - INFO -    Input tensor shape: torch.Size([1, 3, 114, 500])
+2025-07-06 19:15:02,785 - __main__ - INFO -    Input tensor device: cpu
+2025-07-06 19:15:02,786 - __main__ - INFO -    Input tensor stats: min=-2.000, max=1.961, mean=-1.977
+2025-07-06 19:15:02,786 - __main__ - INFO - 🔍 FORWARD PASS ANALYSIS:
+2025-07-06 19:15:02,786 - __main__ - INFO -    Input shape: torch.Size([1, 3, 114, 500]), stats: min=-2.000, max=1.961, mean=-1.977
+2025-07-06 19:15:02,793 - __main__ - INFO -    Model forward pass completed
+2025-07-06 19:15:02,793 - __main__ - INFO -    Raw logits: shape=torch.Size([1, 6]), values=[0.8799811005592346, 1.376887321472168, 1.2962617874145508, -0.9689069390296936, -1.1555876731872559, -4.349484443664551]
+2025-07-06 19:15:02,793 - __main__ - INFO -    Probabilities: [0.22455185651779175, 0.3690797984600067, 0.34049054980278015, 0.03534718230366707, 0.029327860102057457, 0.001202786690555513]
+2025-07-06 19:15:02,793 - __main__ - INFO - 🔍 PREDICTION ANALYSIS:
+2025-07-06 19:15:02,793 - __main__ - INFO -    Predicted class: 1 (circle)
+2025-07-06 19:15:02,793 - __main__ - INFO -    Confidence: 0.369080
+2025-07-06 19:15:02,793 - __main__ - INFO -    All probabilities: {'box': 0.22455185651779175, 'circle': 0.3690797984600067, 'clean': 0.34049054980278015, 'fall': 0.03534718230366707, 'run': 0.029327860102057457, 'walk': 0.001202786690555513}
+2025-07-06 19:15:02,793 - __main__ - INFO -    Probability distribution analysis:
+2025-07-06 19:15:02,793 - __main__ - INFO -      Standard deviation: 0.151669
+2025-07-06 19:15:02,793 - __main__ - INFO -      Range (max-min): 0.367877
+2025-07-06 19:15:02,793 - __main__ - INFO -      Entropy: 1.299853
+2025-07-06 19:15:02,793 - __main__ - INFO - 🎯 INFERENCE #4: circle (confidence: 0.369, std: 0.1517)
+2025-07-06 19:15:02,794 - werkzeug - INFO - 192.168.29.131 - - [06/Jul/2025 19:15:02] "POST /api/v1/inference HTTP/1.1" 200 -
+2025-07-06 19:15:25,684 - __main__ - INFO - Received CSI data from device 588C81420A2C: 2048 samples
+2025-07-06 19:15:25,685 - __main__ - INFO - 🔍 RAW DATA ANALYSIS:
+2025-07-06 19:15:25,685 - __main__ - INFO -    Input type: <class 'list'>
+2025-07-06 19:15:25,685 - __main__ - INFO -    Input length: 2048
+2025-07-06 19:15:25,685 - __main__ - INFO -    Raw data stats: min=0.000, max=39.357, mean=21.113, std=10.660
+2025-07-06 19:15:25,686 - __main__ - INFO -    Raw data sample (first 10): [0.0, 0.0, 0.0, 0.0, 17.088010787963867, 12.529959678649902, 17.691810607910156, 17.20465087890625, 17.691810607910156, 20.124610900878906]
+2025-07-06 19:15:25,686 - __main__ - INFO -    Non-zero values: 1789/2048 (87.4%)
+2025-07-06 19:15:25,686 - __main__ - INFO - 🔍 PADDING: Added 168952 zeros to reach expected size 171000
+2025-07-06 19:15:25,686 - __main__ - INFO - 🔍 RESHAPE: Successfully reshaped to (1, 3, 114, 500)
+2025-07-06 19:15:25,687 - __main__ - INFO - 🔍 PRE-NORM STATS: min=0.000, max=39.357, mean=0.253, std=2.576
+2025-07-06 19:15:25,687 - __main__ - INFO - 🔧 ESP32-ADAPTED NORMALIZATION: (x - 22.0) / 11.0
+2025-07-06 19:15:25,688 - __main__ - INFO - 🔍 POST-NORM STATS: min=-2.000, max=1.578, mean=-1.977, std=0.234
+2025-07-06 19:15:25,688 - __main__ - INFO - 🔍 FINAL TENSOR:
+2025-07-06 19:15:25,688 - __main__ - INFO -    Shape: torch.Size([1, 3, 114, 500])
+2025-07-06 19:15:25,688 - __main__ - INFO -    Device: cpu
+2025-07-06 19:15:25,688 - __main__ - INFO -    Dtype: torch.float32
+2025-07-06 19:15:25,689 - __main__ - INFO -    Contains NaN: False
+2025-07-06 19:15:25,689 - __main__ - INFO -    Contains Inf: False
+2025-07-06 19:15:25,690 - __main__ - INFO -    Min/Max/Mean: -2.000/1.578/-1.977
+2025-07-06 19:15:25,690 - __main__ - INFO - 🔍 MODEL INPUT ANALYSIS:
+2025-07-06 19:15:25,690 - __main__ - INFO -    Input tensor shape: torch.Size([1, 3, 114, 500])
+2025-07-06 19:15:25,690 - __main__ - INFO -    Input tensor device: cpu
+2025-07-06 19:15:25,690 - __main__ - INFO -    Input tensor stats: min=-2.000, max=1.578, mean=-1.977
+2025-07-06 19:15:25,691 - __main__ - INFO - 🔍 FORWARD PASS ANALYSIS:
+2025-07-06 19:15:25,691 - __main__ - INFO -    Input shape: torch.Size([1, 3, 114, 500]), stats: min=-2.000, max=1.578, mean=-1.977
+2025-07-06 19:15:25,703 - __main__ - INFO -    Model forward pass completed
+2025-07-06 19:15:25,703 - __main__ - INFO -    Raw logits: shape=torch.Size([1, 6]), values=[0.8885828256607056, 1.3852324485778809, 1.284692406654358, -0.9722880721092224, -1.1619614362716675, -4.343239784240723]
+2025-07-06 19:15:25,703 - __main__ - INFO -    Probabilities: [0.22630658745765686, 0.3718684911727905, 0.3362988531589508, 0.03519907221198082, 0.029117701575160027, 0.0012093319091945887]
+2025-07-06 19:15:25,703 - __main__ - INFO - 🔍 PREDICTION ANALYSIS:
+2025-07-06 19:15:25,703 - __main__ - INFO -    Predicted class: 1 (circle)
+2025-07-06 19:15:25,703 - __main__ - INFO -    Confidence: 0.371868
+2025-07-06 19:15:25,703 - __main__ - INFO -    All probabilities: {'box': 0.22630658745765686, 'circle': 0.3718684911727905, 'clean': 0.3362988531589508, 'fall': 0.03519907221198082, 'run': 0.029117701575160027, 'walk': 0.0012093319091945887}
+2025-07-06 19:15:25,703 - __main__ - INFO -    Probability distribution analysis:
+2025-07-06 19:15:25,703 - __main__ - INFO -      Standard deviation: 0.151668
+2025-07-06 19:15:25,703 - __main__ - INFO -      Range (max-min): 0.370659
+2025-07-06 19:15:25,703 - __main__ - INFO -      Entropy: 1.299500
+2025-07-06 19:15:25,703 - __main__ - INFO - 🎯 INFERENCE #5: circle (confidence: 0.372, std: 0.1517)
+2025-07-06 19:15:25,704 - werkzeug - INFO - 192.168.29.131 - - [06/Jul/2025 19:15:25] "POST /api/v1/inference HTTP/1.1" 200 -
+2025-07-06 19:15:49,914 - __main__ - INFO - Received CSI data from device 588C81420A2C: 2048 samples
+2025-07-06 19:15:49,914 - __main__ - INFO - 🔍 RAW DATA ANALYSIS:
+2025-07-06 19:15:49,914 - __main__ - INFO -    Input type: <class 'list'>
+2025-07-06 19:15:49,914 - __main__ - INFO -    Input length: 2048
+2025-07-06 19:15:49,915 - __main__ - INFO -    Raw data stats: min=0.000, max=40.361, mean=21.504, std=10.907
+2025-07-06 19:15:49,915 - __main__ - INFO -    Raw data sample (first 10): [0.0, 0.0, 0.0, 0.0, 19.104970932006836, 15.556349754333496, 14.764820098876953, 17.0, 16.492420196533203, 22.0]
+2025-07-06 19:15:49,915 - __main__ - INFO -    Non-zero values: 1787/2048 (87.3%)
+2025-07-06 19:15:49,915 - __main__ - INFO - 🔍 PADDING: Added 168952 zeros to reach expected size 171000
+2025-07-06 19:15:49,915 - __main__ - INFO - 🔍 RESHAPE: Successfully reshaped to (1, 3, 114, 500)
+2025-07-06 19:15:49,916 - __main__ - INFO - 🔍 PRE-NORM STATS: min=0.000, max=40.361, mean=0.258, std=2.626
+2025-07-06 19:15:49,916 - __main__ - INFO - 🔧 ESP32-ADAPTED NORMALIZATION: (x - 22.0) / 11.0
+2025-07-06 19:15:49,917 - __main__ - INFO - 🔍 POST-NORM STATS: min=-2.000, max=1.669, mean=-1.977, std=0.239
+2025-07-06 19:15:49,917 - __main__ - INFO - 🔍 FINAL TENSOR:
+2025-07-06 19:15:49,917 - __main__ - INFO -    Shape: torch.Size([1, 3, 114, 500])
+2025-07-06 19:15:49,917 - __main__ - INFO -    Device: cpu
+2025-07-06 19:15:49,917 - __main__ - INFO -    Dtype: torch.float32
+2025-07-06 19:15:49,917 - __main__ - INFO -    Contains NaN: False
+2025-07-06 19:15:49,918 - __main__ - INFO -    Contains Inf: False
+2025-07-06 19:15:49,918 - __main__ - INFO -    Min/Max/Mean: -2.000/1.669/-1.977
+2025-07-06 19:15:49,919 - __main__ - INFO - 🔍 MODEL STATE ANALYSIS:
+2025-07-06 19:15:49,919 - __main__ - INFO -    Model training mode: False
+2025-07-06 19:15:49,919 - __main__ - INFO -    Model device: cpu
+2025-07-06 19:15:49,919 - __main__ - INFO -    Number of parameters: 11184218
+2025-07-06 19:15:49,919 - __main__ - INFO -    First conv layer weights shape: torch.Size([64, 3, 7, 7])
+2025-07-06 19:15:49,920 - __main__ - INFO -    First conv weights stats: min=-0.105964, max=0.100484, mean=-0.001615
+2025-07-06 19:15:49,920 - __main__ - INFO -    First conv weights std: 0.048306
+2025-07-06 19:15:49,920 - __main__ - INFO -    Final FC layer weights shape: torch.Size([6, 512])
+2025-07-06 19:15:49,920 - __main__ - INFO -    Final FC weights stats: min=-0.068262, max=0.048063, mean=0.000073
+2025-07-06 19:15:49,920 - __main__ - INFO - 🔍 MODEL INPUT ANALYSIS:
+2025-07-06 19:15:49,920 - __main__ - INFO -    Input tensor shape: torch.Size([1, 3, 114, 500])
+2025-07-06 19:15:49,920 - __main__ - INFO -    Input tensor device: cpu
+2025-07-06 19:15:49,920 - __main__ - INFO -    Input tensor stats: min=-2.000, max=1.669, mean=-1.977
+2025-07-06 19:15:49,920 - __main__ - INFO - 🔍 FORWARD PASS ANALYSIS:
+2025-07-06 19:15:49,921 - __main__ - INFO -    Input shape: torch.Size([1, 3, 114, 500]), stats: min=-2.000, max=1.669, mean=-1.977
+2025-07-06 19:15:49,928 - __main__ - INFO -    Model forward pass completed
+2025-07-06 19:15:49,928 - __main__ - INFO -    Raw logits: shape=torch.Size([1, 6]), values=[0.8792868256568909, 1.3713574409484863, 1.3028340339660645, -0.9670194983482361, -1.1538286209106445, -4.352206230163574]
+2025-07-06 19:15:49,928 - __main__ - INFO -    Probabilities: [0.22435803711414337, 0.3669823706150055, 0.3426777124404907, 0.03540796786546707, 0.02937452495098114, 0.0011993144871667027]
+2025-07-06 19:15:49,928 - __main__ - INFO - 🔍 PREDICTION ANALYSIS:
+2025-07-06 19:15:49,928 - __main__ - INFO -    Predicted class: 1 (circle)
+2025-07-06 19:15:49,928 - __main__ - INFO -    Confidence: 0.366982
+2025-07-06 19:15:49,928 - __main__ - INFO -    All probabilities: {'box': 0.22435803711414337, 'circle': 0.3669823706150055, 'clean': 0.3426777124404907, 'fall': 0.03540796786546707, 'run': 0.02937452495098114, 'walk': 0.0011993144871667027}
+2025-07-06 19:15:49,928 - __main__ - INFO -    Probability distribution analysis:
+2025-07-06 19:15:49,928 - __main__ - INFO -      Standard deviation: 0.151598
+2025-07-06 19:15:49,928 - __main__ - INFO -      Range (max-min): 0.365783
+2025-07-06 19:15:49,929 - __main__ - INFO -      Entropy: 1.300161
+2025-07-06 19:15:49,929 - __main__ - INFO - 🎯 INFERENCE #6: circle (confidence: 0.367, std: 0.1516)
+2025-07-06 19:15:49,929 - werkzeug - INFO - 192.168.29.131 - - [06/Jul/2025 19:15:49] "POST /api/v1/inference HTTP/1.1" 200 -
+2025-07-06 19:16:15,447 - __main__ - INFO - Received CSI data from device 588C81420A2C: 2048 samples
+2025-07-06 19:16:15,448 - __main__ - INFO - 🔍 RAW DATA ANALYSIS:
+2025-07-06 19:16:15,449 - __main__ - INFO -    Input type: <class 'list'>
+2025-07-06 19:16:15,449 - __main__ - INFO -    Input length: 2048
+2025-07-06 19:16:15,449 - __main__ - INFO -    Raw data stats: min=0.000, max=41.773, mean=21.265, std=10.996
+2025-07-06 19:16:15,450 - __main__ - INFO -    Raw data sample (first 10): [0.0, 0.0, 0.0, 0.0, 14.866069793701172, 16.278820037841797, 14.866069793701172, 16.278820037841797, 17.0, 18.6010799407959]
+2025-07-06 19:16:15,450 - __main__ - INFO -    Non-zero values: 1785/2048 (87.2%)
+2025-07-06 19:16:15,450 - __main__ - INFO - 🔍 PADDING: Added 168952 zeros to reach expected size 171000
+2025-07-06 19:16:15,450 - __main__ - INFO - 🔍 RESHAPE: Successfully reshaped to (1, 3, 114, 500)
+2025-07-06 19:16:15,451 - __main__ - INFO - 🔍 PRE-NORM STATS: min=0.000, max=41.773, mean=0.255, std=2.608
+2025-07-06 19:16:15,451 - __main__ - INFO - 🔧 ESP32-ADAPTED NORMALIZATION: (x - 22.0) / 11.0
+2025-07-06 19:16:15,452 - __main__ - INFO - 🔍 POST-NORM STATS: min=-2.000, max=1.798, mean=-1.977, std=0.237
+2025-07-06 19:16:15,452 - __main__ - INFO - 🔍 FINAL TENSOR:
+2025-07-06 19:16:15,452 - __main__ - INFO -    Shape: torch.Size([1, 3, 114, 500])
+2025-07-06 19:16:15,452 - __main__ - INFO -    Device: cpu
+2025-07-06 19:16:15,452 - __main__ - INFO -    Dtype: torch.float32
+2025-07-06 19:16:15,453 - __main__ - INFO -    Contains NaN: False
+2025-07-06 19:16:15,453 - __main__ - INFO -    Contains Inf: False
+2025-07-06 19:16:15,454 - __main__ - INFO -    Min/Max/Mean: -2.000/1.798/-1.977
+2025-07-06 19:16:15,456 - __main__ - INFO - 🔍 MODEL INPUT ANALYSIS:
+2025-07-06 19:16:15,456 - __main__ - INFO -    Input tensor shape: torch.Size([1, 3, 114, 500])
+2025-07-06 19:16:15,456 - __main__ - INFO -    Input tensor device: cpu
+2025-07-06 19:16:15,456 - __main__ - INFO -    Input tensor stats: min=-2.000, max=1.798, mean=-1.977
+2025-07-06 19:16:15,457 - __main__ - INFO - 🔍 FORWARD PASS ANALYSIS:
+2025-07-06 19:16:15,457 - __main__ - INFO -    Input shape: torch.Size([1, 3, 114, 500]), stats: min=-2.000, max=1.798, mean=-1.977
+2025-07-06 19:16:15,468 - __main__ - INFO -    Model forward pass completed
+2025-07-06 19:16:15,468 - __main__ - INFO -    Raw logits: shape=torch.Size([1, 6]), values=[0.8785685300827026, 1.3752353191375732, 1.298595666885376, -0.9677146077156067, -1.1549413204193115, -4.352073669433594]
+2025-07-06 19:16:15,468 - __main__ - INFO -    Probabilities: [0.2242511361837387, 0.3684972822666168, 0.34131085872650146, 0.035391915589571, 0.0293489471077919, 0.0011997631518170238]
+2025-07-06 19:16:15,468 - __main__ - INFO - 🔍 PREDICTION ANALYSIS:
+2025-07-06 19:16:15,468 - __main__ - INFO -    Predicted class: 1 (circle)
+2025-07-06 19:16:15,468 - __main__ - INFO -    Confidence: 0.368497
+2025-07-06 19:16:15,468 - __main__ - INFO -    All probabilities: {'box': 0.2242511361837387, 'circle': 0.3684972822666168, 'clean': 0.34131085872650146, 'fall': 0.035391915589571, 'run': 0.0293489471077919, 'walk': 0.0011997631518170238}
+2025-07-06 19:16:15,469 - __main__ - INFO -    Probability distribution analysis:
+2025-07-06 19:16:15,469 - __main__ - INFO -      Standard deviation: 0.151669
+2025-07-06 19:16:15,469 - __main__ - INFO -      Range (max-min): 0.367298
+2025-07-06 19:16:15,469 - __main__ - INFO -      Entropy: 1.299909
+2025-07-06 19:16:15,469 - __main__ - INFO - 🎯 INFERENCE #7: circle (confidence: 0.368, std: 0.1517)
+2025-07-06 19:16:15,469 - werkzeug - INFO - 192.168.29.131 - - [06/Jul/2025 19:16:15] "POST /api/v1/inference HTTP/1.1" 200 -
+2025-07-06 19:16:28,533 - __main__ - INFO - Received CSI data from device 588C81420A2C: 2048 samples
+2025-07-06 19:16:28,535 - __main__ - INFO - 🔍 RAW DATA ANALYSIS:
+2025-07-06 19:16:28,535 - __main__ - INFO -    Input type: <class 'list'>
+2025-07-06 19:16:28,535 - __main__ - INFO -    Input length: 2048
+2025-07-06 19:16:28,535 - __main__ - INFO -    Raw data stats: min=0.000, max=40.112, mean=21.210, std=10.791
+2025-07-06 19:16:28,535 - __main__ - INFO -    Raw data sample (first 10): [0.0, 0.0, 0.0, 0.0, 13.601469993591309, 12.649109840393066, 16.763050079345703, 15.811389923095703, 15.297060012817383, 18.0]
+2025-07-06 19:16:28,535 - __main__ - INFO -    Non-zero values: 1788/2048 (87.3%)
+2025-07-06 19:16:28,536 - __main__ - INFO - 🔍 PADDING: Added 168952 zeros to reach expected size 171000
+2025-07-06 19:16:28,536 - __main__ - INFO - 🔍 RESHAPE: Successfully reshaped to (1, 3, 114, 500)
+2025-07-06 19:16:28,536 - __main__ - INFO - 🔍 PRE-NORM STATS: min=0.000, max=40.112, mean=0.254, std=2.592
+2025-07-06 19:16:28,537 - __main__ - INFO - 🔧 ESP32-ADAPTED NORMALIZATION: (x - 22.0) / 11.0
+2025-07-06 19:16:28,537 - __main__ - INFO - 🔍 POST-NORM STATS: min=-2.000, max=1.647, mean=-1.977, std=0.236
+2025-07-06 19:16:28,537 - __main__ - INFO - 🔍 FINAL TENSOR:
+2025-07-06 19:16:28,537 - __main__ - INFO -    Shape: torch.Size([1, 3, 114, 500])
+2025-07-06 19:16:28,537 - __main__ - INFO -    Device: cpu
+2025-07-06 19:16:28,537 - __main__ - INFO -    Dtype: torch.float32
+2025-07-06 19:16:28,538 - __main__ - INFO -    Contains NaN: False
+2025-07-06 19:16:28,538 - __main__ - INFO -    Contains Inf: False
+2025-07-06 19:16:28,539 - __main__ - INFO -    Min/Max/Mean: -2.000/1.647/-1.977
+2025-07-06 19:16:28,539 - __main__ - INFO - 🔍 MODEL INPUT ANALYSIS:
+2025-07-06 19:16:28,539 - __main__ - INFO -    Input tensor shape: torch.Size([1, 3, 114, 500])
+2025-07-06 19:16:28,539 - __main__ - INFO -    Input tensor device: cpu
+2025-07-06 19:16:28,539 - __main__ - INFO -    Input tensor stats: min=-2.000, max=1.647, mean=-1.977
+2025-07-06 19:16:28,540 - __main__ - INFO - 🔍 FORWARD PASS ANALYSIS:
+2025-07-06 19:16:28,540 - __main__ - INFO -    Input shape: torch.Size([1, 3, 114, 500]), stats: min=-2.000, max=1.647, mean=-1.977
+2025-07-06 19:16:28,553 - __main__ - INFO -    Model forward pass completed
+2025-07-06 19:16:28,553 - __main__ - INFO -    Raw logits: shape=torch.Size([1, 6]), values=[0.8710694909095764, 1.3615134954452515, 1.3186883926391602, -0.9655875563621521, -1.1461228132247925, -4.357723236083984]
+2025-07-06 19:16:28,553 - __main__ - INFO -    Probabilities: [0.2224515676498413, 0.3632725477218628, 0.3480437695980072, 0.035447489470243454, 0.02959238365292549, 0.0011923385318368673]
+2025-07-06 19:16:28,553 - __main__ - INFO - 🔍 PREDICTION ANALYSIS:
+2025-07-06 19:16:28,553 - __main__ - INFO -    Predicted class: 1 (circle)
+2025-07-06 19:16:28,553 - __main__ - INFO -    Confidence: 0.363273
+2025-07-06 19:16:28,553 - __main__ - INFO -    All probabilities: {'box': 0.2224515676498413, 'circle': 0.3632725477218628, 'clean': 0.3480437695980072, 'fall': 0.035447489470243454, 'run': 0.02959238365292549, 'walk': 0.0011923385318368673}
+2025-07-06 19:16:28,553 - __main__ - INFO -    Probability distribution analysis:
+2025-07-06 19:16:28,553 - __main__ - INFO -      Standard deviation: 0.151687
+2025-07-06 19:16:28,553 - __main__ - INFO -      Range (max-min): 0.362080
+2025-07-06 19:16:28,553 - __main__ - INFO -      Entropy: 1.300123
+2025-07-06 19:16:28,553 - __main__ - INFO - 🎯 INFERENCE #8: circle (confidence: 0.363, std: 0.1517)
+2025-07-06 19:16:28,554 - werkzeug - INFO - 192.168.29.131 - - [06/Jul/2025 19:16:28] "POST /api/v1/inference HTTP/1.1" 200 -
+2025-07-06 19:16:55,126 - __main__ - INFO - Received CSI data from device 588C81420A2C: 2048 samples
+2025-07-06 19:16:55,127 - __main__ - INFO - 🔍 RAW DATA ANALYSIS:
+2025-07-06 19:16:55,127 - __main__ - INFO -    Input type: <class 'list'>
+2025-07-06 19:16:55,127 - __main__ - INFO -    Input length: 2048
+2025-07-06 19:16:55,127 - __main__ - INFO -    Raw data stats: min=0.000, max=39.459, mean=21.169, std=10.598
+2025-07-06 19:16:55,127 - __main__ - INFO -    Raw data sample (first 10): [0.0, 0.0, 0.0, 0.0, 11.31371021270752, 12.806249618530273, 13.928389549255371, 16.763050079345703, 15.297060012817383, 18.110769271850586]
+2025-07-06 19:16:55,127 - __main__ - INFO -    Non-zero values: 1789/2048 (87.4%)
+2025-07-06 19:16:55,128 - __main__ - INFO - 🔍 PADDING: Added 168952 zeros to reach expected size 171000
+2025-07-06 19:16:55,128 - __main__ - INFO - 🔍 RESHAPE: Successfully reshaped to (1, 3, 114, 500)
+2025-07-06 19:16:55,128 - __main__ - INFO - 🔍 PRE-NORM STATS: min=0.000, max=39.459, mean=0.254, std=2.578
+2025-07-06 19:16:55,129 - __main__ - INFO - 🔧 ESP32-ADAPTED NORMALIZATION: (x - 22.0) / 11.0
+2025-07-06 19:16:55,129 - __main__ - INFO - 🔍 POST-NORM STATS: min=-2.000, max=1.587, mean=-1.977, std=0.234
+2025-07-06 19:16:55,129 - __main__ - INFO - 🔍 FINAL TENSOR:
+2025-07-06 19:16:55,129 - __main__ - INFO -    Shape: torch.Size([1, 3, 114, 500])
+2025-07-06 19:16:55,129 - __main__ - INFO -    Device: cpu
+2025-07-06 19:16:55,130 - __main__ - INFO -    Dtype: torch.float32
+2025-07-06 19:16:55,130 - __main__ - INFO -    Contains NaN: False
+2025-07-06 19:16:55,130 - __main__ - INFO -    Contains Inf: False
+2025-07-06 19:16:55,130 - __main__ - INFO -    Min/Max/Mean: -2.000/1.587/-1.977
+2025-07-06 19:16:55,130 - __main__ - INFO - 🔍 MODEL INPUT ANALYSIS:
+2025-07-06 19:16:55,130 - __main__ - INFO -    Input tensor shape: torch.Size([1, 3, 114, 500])
+2025-07-06 19:16:55,130 - __main__ - INFO -    Input tensor device: cpu
+2025-07-06 19:16:55,131 - __main__ - INFO -    Input tensor stats: min=-2.000, max=1.587, mean=-1.977
+2025-07-06 19:16:55,131 - __main__ - INFO - 🔍 FORWARD PASS ANALYSIS:
+2025-07-06 19:16:55,131 - __main__ - INFO -    Input shape: torch.Size([1, 3, 114, 500]), stats: min=-2.000, max=1.587, mean=-1.977
+2025-07-06 19:16:55,135 - __main__ - INFO -    Model forward pass completed
+2025-07-06 19:16:55,135 - __main__ - INFO -    Raw logits: shape=torch.Size([1, 6]), values=[0.8802765011787415, 1.3764519691467285, 1.2980377674102783, -0.9696543216705322, -1.1552964448928833, -4.350282192230225]
+2025-07-06 19:16:55,135 - __main__ - INFO -    Probabilities: [0.22450768947601318, 0.36873766779899597, 0.34092798829078674, 0.03530339524149895, 0.029321974143385887, 0.0012012363877147436]
+2025-07-06 19:16:55,135 - __main__ - INFO - 🔍 PREDICTION ANALYSIS:
+2025-07-06 19:16:55,135 - __main__ - INFO -    Predicted class: 1 (circle)
+2025-07-06 19:16:55,135 - __main__ - INFO -    Confidence: 0.368738
+2025-07-06 19:16:55,135 - __main__ - INFO -    All probabilities: {'box': 0.22450768947601318, 'circle': 0.36873766779899597, 'clean': 0.34092798829078674, 'fall': 0.03530339524149895, 'run': 0.029321974143385887, 'walk': 0.0012012363877147436}
+2025-07-06 19:16:55,136 - __main__ - INFO -    Probability distribution analysis:
+2025-07-06 19:16:55,136 - __main__ - INFO -      Standard deviation: 0.151682
+2025-07-06 19:16:55,136 - __main__ - INFO -      Range (max-min): 0.367536
+2025-07-06 19:16:55,136 - __main__ - INFO -      Entropy: 1.299739
+2025-07-06 19:16:55,136 - __main__ - INFO - 🎯 INFERENCE #9: circle (confidence: 0.369, std: 0.1517)
+2025-07-06 19:16:55,136 - werkzeug - INFO - 192.168.29.131 - - [06/Jul/2025 19:16:55] "POST /api/v1/inference HTTP/1.1" 200 -
+2025-07-06 19:17:28,721 - __main__ - INFO - Received CSI data from device 588C81420A2C: 2048 samples
+2025-07-06 19:17:28,722 - __main__ - INFO - 🔍 RAW DATA ANALYSIS:
+2025-07-06 19:17:28,722 - __main__ - INFO -    Input type: <class 'list'>
+2025-07-06 19:17:28,722 - __main__ - INFO -    Input length: 2048
+2025-07-06 19:17:28,722 - __main__ - INFO -    Raw data stats: min=0.000, max=44.102, mean=21.454, std=10.800
+2025-07-06 19:17:28,722 - __main__ - INFO -    Raw data sample (first 10): [0.0, 0.0, 0.0, 0.0, 15.231550216674805, 13.601469993591309, 16.12451934814453, 17.20465087890625, 16.278820037841797, 14.764820098876953]
+2025-07-06 19:17:28,722 - __main__ - INFO -    Non-zero values: 1787/2048 (87.3%)
+2025-07-06 19:17:28,722 - __main__ - INFO - 🔍 PADDING: Added 168952 zeros to reach expected size 171000
+2025-07-06 19:17:28,722 - __main__ - INFO - 🔍 RESHAPE: Successfully reshaped to (1, 3, 114, 500)
+2025-07-06 19:17:28,722 - __main__ - INFO - 🔍 PRE-NORM STATS: min=0.000, max=44.102, mean=0.257, std=2.616
+2025-07-06 19:17:28,723 - __main__ - INFO - 🔧 ESP32-ADAPTED NORMALIZATION: (x - 22.0) / 11.0
+2025-07-06 19:17:28,723 - __main__ - INFO - 🔍 POST-NORM STATS: min=-2.000, max=2.009, mean=-1.977, std=0.238
+2025-07-06 19:17:28,723 - __main__ - INFO - 🔍 FINAL TENSOR:
+2025-07-06 19:17:28,723 - __main__ - INFO -    Shape: torch.Size([1, 3, 114, 500])
+2025-07-06 19:17:28,723 - __main__ - INFO -    Device: cpu
+2025-07-06 19:17:28,723 - __main__ - INFO -    Dtype: torch.float32
+2025-07-06 19:17:28,723 - __main__ - INFO -    Contains NaN: False
+2025-07-06 19:17:28,723 - __main__ - INFO -    Contains Inf: False
+2025-07-06 19:17:28,724 - __main__ - INFO -    Min/Max/Mean: -2.000/2.009/-1.977
+2025-07-06 19:17:28,724 - __main__ - INFO - 🔍 MODEL INPUT ANALYSIS:
+2025-07-06 19:17:28,724 - __main__ - INFO -    Input tensor shape: torch.Size([1, 3, 114, 500])
+2025-07-06 19:17:28,724 - __main__ - INFO -    Input tensor device: cpu
+2025-07-06 19:17:28,724 - __main__ - INFO -    Input tensor stats: min=-2.000, max=2.009, mean=-1.977
+2025-07-06 19:17:28,724 - __main__ - INFO - 🔍 FORWARD PASS ANALYSIS:
+2025-07-06 19:17:28,724 - __main__ - INFO -    Input shape: torch.Size([1, 3, 114, 500]), stats: min=-2.000, max=2.009, mean=-1.977
+2025-07-06 19:17:28,728 - __main__ - INFO -    Model forward pass completed
+2025-07-06 19:17:28,729 - __main__ - INFO -    Raw logits: shape=torch.Size([1, 6]), values=[0.878725528717041, 1.372817039489746, 1.3023278713226318, -0.9683786034584045, -1.1534837484359741, -4.351687431335449]
+2025-07-06 19:17:28,729 - __main__ - INFO -    Probabilities: [0.2241874635219574, 0.367445170879364, 0.3424360454082489, 0.035352833569049835, 0.029378795996308327, 0.001199697726406157]
+2025-07-06 19:17:28,729 - __main__ - INFO - 🔍 PREDICTION ANALYSIS:
+2025-07-06 19:17:28,729 - __main__ - INFO -    Predicted class: 1 (circle)
+2025-07-06 19:17:28,729 - __main__ - INFO -    Confidence: 0.367445
+2025-07-06 19:17:28,729 - __main__ - INFO -    All probabilities: {'box': 0.2241874635219574, 'circle': 0.367445170879364, 'clean': 0.3424360454082489, 'fall': 0.035352833569049835, 'run': 0.029378795996308327, 'walk': 0.001199697726406157}
+2025-07-06 19:17:28,729 - __main__ - INFO -    Probability distribution analysis:
+2025-07-06 19:17:28,729 - __main__ - INFO -      Standard deviation: 0.151650
+2025-07-06 19:17:28,729 - __main__ - INFO -      Range (max-min): 0.366245
+2025-07-06 19:17:28,729 - __main__ - INFO -      Entropy: 1.299944
+2025-07-06 19:17:28,729 - __main__ - INFO - 🎯 INFERENCE #10: circle (confidence: 0.367, std: 0.1516)
+2025-07-06 19:17:28,730 - werkzeug - INFO - 192.168.29.131 - - [06/Jul/2025 19:17:28] "POST /api/v1/inference HTTP/1.1" 200 -
+2025-07-06 19:17:57,597 - __main__ - INFO - Received CSI data from device 588C81420A2C: 2048 samples
+2025-07-06 19:17:57,598 - __main__ - INFO - 🔍 RAW DATA ANALYSIS:
+2025-07-06 19:17:57,599 - __main__ - INFO -    Input type: <class 'list'>
+2025-07-06 19:17:57,599 - __main__ - INFO -    Input length: 2048
+2025-07-06 19:17:57,599 - __main__ - INFO -    Raw data stats: min=0.000, max=40.013, mean=20.916, std=10.639
+2025-07-06 19:17:57,599 - __main__ - INFO -    Raw data sample (first 10): [0.0, 0.0, 0.0, 0.0, 17.0, 17.029390335083008, 18.248289108276367, 17.088010787963867, 17.888540267944336, 18.6010799407959]
+2025-07-06 19:17:57,599 - __main__ - INFO -    Non-zero values: 1785/2048 (87.2%)
+2025-07-06 19:17:57,600 - __main__ - INFO - 🔍 PADDING: Added 168952 zeros to reach expected size 171000
+2025-07-06 19:17:57,600 - __main__ - INFO - 🔍 RESHAPE: Successfully reshaped to (1, 3, 114, 500)
+2025-07-06 19:17:57,601 - __main__ - INFO - 🔍 PRE-NORM STATS: min=0.000, max=40.013, mean=0.251, std=2.556
+2025-07-06 19:17:57,602 - __main__ - INFO - 🔧 ESP32-ADAPTED NORMALIZATION: (x - 22.0) / 11.0
+2025-07-06 19:17:57,603 - __main__ - INFO - 🔍 POST-NORM STATS: min=-2.000, max=1.638, mean=-1.977, std=0.232
+2025-07-06 19:17:57,603 - __main__ - INFO - 🔍 FINAL TENSOR:
+2025-07-06 19:17:57,603 - __main__ - INFO -    Shape: torch.Size([1, 3, 114, 500])
+2025-07-06 19:17:57,604 - __main__ - INFO -    Device: cpu
+2025-07-06 19:17:57,604 - __main__ - INFO -    Dtype: torch.float32
+2025-07-06 19:17:57,604 - __main__ - INFO -    Contains NaN: False
+2025-07-06 19:17:57,605 - __main__ - INFO -    Contains Inf: False
+2025-07-06 19:17:57,606 - __main__ - INFO -    Min/Max/Mean: -2.000/1.638/-1.977
+2025-07-06 19:17:57,606 - __main__ - INFO - 🔍 MODEL STATE ANALYSIS:
+2025-07-06 19:17:57,606 - __main__ - INFO -    Model training mode: False
+2025-07-06 19:17:57,606 - __main__ - INFO -    Model device: cpu
+2025-07-06 19:17:57,606 - __main__ - INFO -    Number of parameters: 11184218
+2025-07-06 19:17:57,606 - __main__ - INFO -    First conv layer weights shape: torch.Size([64, 3, 7, 7])
+2025-07-06 19:17:57,607 - __main__ - INFO -    First conv weights stats: min=-0.105964, max=0.100484, mean=-0.001615
+2025-07-06 19:17:57,607 - __main__ - INFO -    First conv weights std: 0.048306
+2025-07-06 19:17:57,607 - __main__ - INFO -    Final FC layer weights shape: torch.Size([6, 512])
+2025-07-06 19:17:57,607 - __main__ - INFO -    Final FC weights stats: min=-0.068262, max=0.048063, mean=0.000073
+2025-07-06 19:17:57,607 - __main__ - INFO - 🔍 MODEL INPUT ANALYSIS:
+2025-07-06 19:17:57,607 - __main__ - INFO -    Input tensor shape: torch.Size([1, 3, 114, 500])
+2025-07-06 19:17:57,607 - __main__ - INFO -    Input tensor device: cpu
+2025-07-06 19:17:57,607 - __main__ - INFO -    Input tensor stats: min=-2.000, max=1.638, mean=-1.977
+2025-07-06 19:17:57,608 - __main__ - INFO - 🔍 FORWARD PASS ANALYSIS:
+2025-07-06 19:17:57,608 - __main__ - INFO -    Input shape: torch.Size([1, 3, 114, 500]), stats: min=-2.000, max=1.638, mean=-1.977
+2025-07-06 19:17:57,620 - __main__ - INFO -    Model forward pass completed
+2025-07-06 19:17:57,620 - __main__ - INFO -    Raw logits: shape=torch.Size([1, 6]), values=[0.8877863883972168, 1.3808443546295166, 1.2863489389419556, -0.9669532775878906, -1.1611464023590088, -4.345322608947754]
+2025-07-06 19:17:57,620 - __main__ - INFO -    Probabilities: [0.22636210918426514, 0.37062618136405945, 0.33720752596855164, 0.03542423993349075, 0.029171820729970932, 0.001208073808811605]
+2025-07-06 19:17:57,620 - __main__ - INFO - 🔍 PREDICTION ANALYSIS:
+2025-07-06 19:17:57,620 - __main__ - INFO -    Predicted class: 1 (circle)
+2025-07-06 19:17:57,620 - __main__ - INFO -    Confidence: 0.370626
+2025-07-06 19:17:57,620 - __main__ - INFO -    All probabilities: {'box': 0.22636210918426514, 'circle': 0.37062618136405945, 'clean': 0.33720752596855164, 'fall': 0.03542423993349075, 'run': 0.029171820729970932, 'walk': 0.001208073808811605}
+2025-07-06 19:17:57,621 - __main__ - INFO -    Probability distribution analysis:
+2025-07-06 19:17:57,621 - __main__ - INFO -      Standard deviation: 0.151522
+2025-07-06 19:17:57,621 - __main__ - INFO -      Range (max-min): 0.369418
+2025-07-06 19:17:57,621 - __main__ - INFO -      Entropy: 1.300277
+2025-07-06 19:17:57,621 - __main__ - INFO - 🎯 INFERENCE #11: circle (confidence: 0.371, std: 0.1515)
+2025-07-06 19:17:57,621 - werkzeug - INFO - 192.168.29.131 - - [06/Jul/2025 19:17:57] "POST /api/v1/inference HTTP/1.1" 200 -
+2025-07-06 19:18:07,709 - __main__ - INFO - Received CSI data from device 588C81420A2C: 2048 samples
+2025-07-06 19:18:07,709 - __main__ - INFO - 🔍 RAW DATA ANALYSIS:
+2025-07-06 19:18:07,709 - __main__ - INFO -    Input type: <class 'list'>
+2025-07-06 19:18:07,709 - __main__ - INFO -    Input length: 2048
+2025-07-06 19:18:07,710 - __main__ - INFO -    Raw data stats: min=0.000, max=41.000, mean=21.425, std=10.807
+2025-07-06 19:18:07,710 - __main__ - INFO -    Raw data sample (first 10): [0.0, 0.0, 0.0, 0.0, 10.630149841308594, 13.601469993591309, 11.401749610900879, 13.341659545898438, 15.132749557495117, 14.317819595336914]
+2025-07-06 19:18:07,710 - __main__ - INFO -    Non-zero values: 1788/2048 (87.3%)
+2025-07-06 19:18:07,711 - __main__ - INFO - 🔍 PADDING: Added 168952 zeros to reach expected size 171000
+2025-07-06 19:18:07,711 - __main__ - INFO - 🔍 RESHAPE: Successfully reshaped to (1, 3, 114, 500)
+2025-07-06 19:18:07,712 - __main__ - INFO - 🔍 PRE-NORM STATS: min=0.000, max=41.000, mean=0.257, std=2.614
+2025-07-06 19:18:07,713 - __main__ - INFO - 🔧 ESP32-ADAPTED NORMALIZATION: (x - 22.0) / 11.0
+2025-07-06 19:18:07,713 - __main__ - INFO - 🔍 POST-NORM STATS: min=-2.000, max=1.727, mean=-1.977, std=0.238
+2025-07-06 19:18:07,714 - __main__ - INFO - 🔍 FINAL TENSOR:
+2025-07-06 19:18:07,714 - __main__ - INFO -    Shape: torch.Size([1, 3, 114, 500])
+2025-07-06 19:18:07,714 - __main__ - INFO -    Device: cpu
+2025-07-06 19:18:07,714 - __main__ - INFO -    Dtype: torch.float32
+2025-07-06 19:18:07,714 - __main__ - INFO -    Contains NaN: False
+2025-07-06 19:18:07,715 - __main__ - INFO -    Contains Inf: False
+2025-07-06 19:18:07,715 - __main__ - INFO -    Min/Max/Mean: -2.000/1.727/-1.977
+2025-07-06 19:18:07,716 - __main__ - INFO - 🔍 MODEL INPUT ANALYSIS:
+2025-07-06 19:18:07,717 - __main__ - INFO -    Input tensor shape: torch.Size([1, 3, 114, 500])
+2025-07-06 19:18:07,717 - __main__ - INFO -    Input tensor device: cpu
+2025-07-06 19:18:07,717 - __main__ - INFO -    Input tensor stats: min=-2.000, max=1.727, mean=-1.977
+2025-07-06 19:18:07,718 - __main__ - INFO - 🔍 FORWARD PASS ANALYSIS:
+2025-07-06 19:18:07,718 - __main__ - INFO -    Input shape: torch.Size([1, 3, 114, 500]), stats: min=-2.000, max=1.727, mean=-1.977
+2025-07-06 19:18:07,726 - __main__ - INFO -    Model forward pass completed
+2025-07-06 19:18:07,727 - __main__ - INFO -    Raw logits: shape=torch.Size([1, 6]), values=[0.8767527341842651, 1.3729281425476074, 1.30301034450531, -0.9685680866241455, -1.152712345123291, -4.352745532989502]
+2025-07-06 19:18:07,727 - __main__ - INFO -    Probabilities: [0.22377973794937134, 0.367542028427124, 0.342722088098526, 0.03535152226686478, 0.029405955225229263, 0.0011986116878688335]
+2025-07-06 19:18:07,727 - __main__ - INFO - 🔍 PREDICTION ANALYSIS:
+2025-07-06 19:18:07,727 - __main__ - INFO -    Predicted class: 1 (circle)
+2025-07-06 19:18:07,727 - __main__ - INFO -    Confidence: 0.367542
+2025-07-06 19:18:07,727 - __main__ - INFO -    All probabilities: {'box': 0.22377973794937134, 'circle': 0.367542028427124, 'clean': 0.342722088098526, 'fall': 0.03535152226686478, 'run': 0.029405955225229263, 'walk': 0.0011986116878688335}
+2025-07-06 19:18:07,727 - __main__ - INFO -    Probability distribution analysis:
+2025-07-06 19:18:07,727 - __main__ - INFO -      Standard deviation: 0.151697
+2025-07-06 19:18:07,727 - __main__ - INFO -      Range (max-min): 0.366343
+2025-07-06 19:18:07,727 - __main__ - INFO -      Entropy: 1.299821
+2025-07-06 19:18:07,727 - __main__ - INFO - 🎯 INFERENCE #12: circle (confidence: 0.368, std: 0.1517)
+2025-07-06 19:18:07,727 - werkzeug - INFO - 192.168.29.131 - - [06/Jul/2025 19:18:07] "POST /api/v1/inference HTTP/1.1" 200 -
+2025-07-06 19:18:32,113 - __main__ - INFO - Received CSI data from device 588C81420A2C: 2048 samples
+2025-07-06 19:18:32,114 - __main__ - INFO - 🔍 RAW DATA ANALYSIS:
+2025-07-06 19:18:32,114 - __main__ - INFO -    Input type: <class 'list'>
+2025-07-06 19:18:32,114 - __main__ - INFO -    Input length: 2048
+2025-07-06 19:18:32,114 - __main__ - INFO -    Raw data stats: min=0.000, max=43.417, mean=20.991, std=10.574
+2025-07-06 19:18:32,114 - __main__ - INFO -    Raw data sample (first 10): [0.0, 0.0, 0.0, 0.0, 3.60555100440979, 1.0, 17.492860794067383, 19.235380172729492, 19.723079681396484, 19.723079681396484]
+2025-07-06 19:18:32,114 - __main__ - INFO -    Non-zero values: 1785/2048 (87.2%)
+2025-07-06 19:18:32,115 - __main__ - INFO - 🔍 PADDING: Added 168952 zeros to reach expected size 171000
+2025-07-06 19:18:32,115 - __main__ - INFO - 🔍 RESHAPE: Successfully reshaped to (1, 3, 114, 500)
+2025-07-06 19:18:32,115 - __main__ - INFO - 🔍 PRE-NORM STATS: min=0.000, max=43.417, mean=0.251, std=2.560
+2025-07-06 19:18:32,116 - __main__ - INFO - 🔧 ESP32-ADAPTED NORMALIZATION: (x - 22.0) / 11.0
+2025-07-06 19:18:32,116 - __main__ - INFO - 🔍 POST-NORM STATS: min=-2.000, max=1.947, mean=-1.977, std=0.233
+2025-07-06 19:18:32,116 - __main__ - INFO - 🔍 FINAL TENSOR:
+2025-07-06 19:18:32,117 - __main__ - INFO -    Shape: torch.Size([1, 3, 114, 500])
+2025-07-06 19:18:32,117 - __main__ - INFO -    Device: cpu
+2025-07-06 19:18:32,117 - __main__ - INFO -    Dtype: torch.float32
+2025-07-06 19:18:32,117 - __main__ - INFO -    Contains NaN: False
+2025-07-06 19:18:32,117 - __main__ - INFO -    Contains Inf: False
+2025-07-06 19:18:32,117 - __main__ - INFO -    Min/Max/Mean: -2.000/1.947/-1.977
+2025-07-06 19:18:32,117 - __main__ - INFO - 🔍 MODEL INPUT ANALYSIS:
+2025-07-06 19:18:32,117 - __main__ - INFO -    Input tensor shape: torch.Size([1, 3, 114, 500])
+2025-07-06 19:18:32,118 - __main__ - INFO -    Input tensor device: cpu
+2025-07-06 19:18:32,118 - __main__ - INFO -    Input tensor stats: min=-2.000, max=1.947, mean=-1.977
+2025-07-06 19:18:32,119 - __main__ - INFO - 🔍 FORWARD PASS ANALYSIS:
+2025-07-06 19:18:32,119 - __main__ - INFO -    Input shape: torch.Size([1, 3, 114, 500]), stats: min=-2.000, max=1.947, mean=-1.977
+2025-07-06 19:18:32,131 - __main__ - INFO -    Model forward pass completed
+2025-07-06 19:18:32,132 - __main__ - INFO -    Raw logits: shape=torch.Size([1, 6]), values=[0.8811810612678528, 1.3752472400665283, 1.2976857423782349, -0.9688494801521301, -1.1556140184402466, -4.349323272705078]
+2025-07-06 19:18:32,132 - __main__ - INFO -    Probabilities: [0.22478742897510529, 0.36841920018196106, 0.34092411398887634, 0.03534386307001114, 0.02932264283299446, 0.001202798797748983]
+2025-07-06 19:18:32,132 - __main__ - INFO - 🔍 PREDICTION ANALYSIS:
+2025-07-06 19:18:32,132 - __main__ - INFO -    Predicted class: 1 (circle)
+2025-07-06 19:18:32,132 - __main__ - INFO -    Confidence: 0.368419
+2025-07-06 19:18:32,132 - __main__ - INFO -    All probabilities: {'box': 0.22478742897510529, 'circle': 0.36841920018196106, 'clean': 0.34092411398887634, 'fall': 0.03534386307001114, 'run': 0.02932264283299446, 'walk': 0.001202798797748983}
+2025-07-06 19:18:32,132 - __main__ - INFO -    Probability distribution analysis:
+2025-07-06 19:18:32,132 - __main__ - INFO -      Standard deviation: 0.151622
+2025-07-06 19:18:32,132 - __main__ - INFO -      Range (max-min): 0.367216
+2025-07-06 19:18:32,132 - __main__ - INFO -      Entropy: 1.299983
+2025-07-06 19:18:32,132 - __main__ - INFO - 🎯 INFERENCE #13: circle (confidence: 0.368, std: 0.1516)
+2025-07-06 19:18:32,132 - werkzeug - INFO - 192.168.29.131 - - [06/Jul/2025 19:18:32] "POST /api/v1/inference HTTP/1.1" 200 -
+2025-07-06 19:18:58,642 - __main__ - INFO - Received CSI data from device 588C81420A2C: 2048 samples
+2025-07-06 19:18:58,643 - __main__ - INFO - 🔍 RAW DATA ANALYSIS:
+2025-07-06 19:18:58,643 - __main__ - INFO -    Input type: <class 'list'>
+2025-07-06 19:18:58,643 - __main__ - INFO -    Input length: 2048
+2025-07-06 19:18:58,643 - __main__ - INFO -    Raw data stats: min=0.000, max=39.205, mean=20.902, std=10.542
+2025-07-06 19:18:58,643 - __main__ - INFO -    Raw data sample (first 10): [0.0, 0.0, 0.0, 0.0, 17.720050811767578, 17.11724090576172, 17.464250564575195, 16.031219482421875, 18.86795997619629, 22.847320556640625]
+2025-07-06 19:18:58,643 - __main__ - INFO -    Non-zero values: 1787/2048 (87.3%)
+2025-07-06 19:18:58,644 - __main__ - INFO - 🔍 PADDING: Added 168952 zeros to reach expected size 171000
+2025-07-06 19:18:58,644 - __main__ - INFO - 🔍 RESHAPE: Successfully reshaped to (1, 3, 114, 500)
+2025-07-06 19:18:58,644 - __main__ - INFO - 🔍 PRE-NORM STATS: min=0.000, max=39.205, mean=0.250, std=2.550
+2025-07-06 19:18:58,644 - __main__ - INFO - 🔧 ESP32-ADAPTED NORMALIZATION: (x - 22.0) / 11.0
+2025-07-06 19:18:58,645 - __main__ - INFO - 🔍 POST-NORM STATS: min=-2.000, max=1.564, mean=-1.977, std=0.232
+2025-07-06 19:18:58,645 - __main__ - INFO - 🔍 FINAL TENSOR:
+2025-07-06 19:18:58,645 - __main__ - INFO -    Shape: torch.Size([1, 3, 114, 500])
+2025-07-06 19:18:58,645 - __main__ - INFO -    Device: cpu
+2025-07-06 19:18:58,645 - __main__ - INFO -    Dtype: torch.float32
+2025-07-06 19:18:58,646 - __main__ - INFO -    Contains NaN: False
+2025-07-06 19:18:58,646 - __main__ - INFO -    Contains Inf: False
+2025-07-06 19:18:58,646 - __main__ - INFO -    Min/Max/Mean: -2.000/1.564/-1.977
+2025-07-06 19:18:58,646 - __main__ - INFO - 🔍 MODEL INPUT ANALYSIS:
+2025-07-06 19:18:58,646 - __main__ - INFO -    Input tensor shape: torch.Size([1, 3, 114, 500])
+2025-07-06 19:18:58,646 - __main__ - INFO -    Input tensor device: cpu
+2025-07-06 19:18:58,647 - __main__ - INFO -    Input tensor stats: min=-2.000, max=1.564, mean=-1.977
+2025-07-06 19:18:58,647 - __main__ - INFO - 🔍 FORWARD PASS ANALYSIS:
+2025-07-06 19:18:58,647 - __main__ - INFO -    Input shape: torch.Size([1, 3, 114, 500]), stats: min=-2.000, max=1.564, mean=-1.977
+2025-07-06 19:18:58,656 - __main__ - INFO -    Model forward pass completed
+2025-07-06 19:18:58,656 - __main__ - INFO -    Raw logits: shape=torch.Size([1, 6]), values=[0.88250333070755, 1.3820726871490479, 1.2893738746643066, -0.9690564870834351, -1.1586462259292603, -4.34869909286499]
+2025-07-06 19:18:58,656 - __main__ - INFO -    Probabilities: [0.2251066118478775, 0.3709782660007477, 0.3381347954273224, 0.03533996269106865, 0.02923668920993805, 0.0012036655098199844]
+2025-07-06 19:18:58,656 - __main__ - INFO - 🔍 PREDICTION ANALYSIS:
+2025-07-06 19:18:58,656 - __main__ - INFO -    Predicted class: 1 (circle)
+2025-07-06 19:18:58,656 - __main__ - INFO -    Confidence: 0.370978
+2025-07-06 19:18:58,656 - __main__ - INFO -    All probabilities: {'box': 0.2251066118478775, 'circle': 0.3709782660007477, 'clean': 0.3381347954273224, 'fall': 0.03533996269106865, 'run': 0.02923668920993805, 'walk': 0.0012036655098199844}
+2025-07-06 19:18:58,656 - __main__ - INFO -    Probability distribution analysis:
+2025-07-06 19:18:58,656 - __main__ - INFO -      Standard deviation: 0.151697
+2025-07-06 19:18:58,656 - __main__ - INFO -      Range (max-min): 0.369775
+2025-07-06 19:18:58,656 - __main__ - INFO -      Entropy: 1.299682
+2025-07-06 19:18:58,656 - __main__ - INFO - 🎯 INFERENCE #14: circle (confidence: 0.371, std: 0.1517)
+2025-07-06 19:18:58,657 - werkzeug - INFO - 192.168.29.131 - - [06/Jul/2025 19:18:58] "POST /api/v1/inference HTTP/1.1" 200 -
+2025-07-06 19:19:28,940 - __main__ - INFO - Received CSI data from device 588C81420A2C: 2048 samples
+2025-07-06 19:19:28,941 - __main__ - INFO - 🔍 RAW DATA ANALYSIS:
+2025-07-06 19:19:28,941 - __main__ - INFO -    Input type: <class 'list'>
+2025-07-06 19:19:28,941 - __main__ - INFO -    Input length: 2048
+2025-07-06 19:19:28,941 - __main__ - INFO -    Raw data stats: min=0.000, max=39.623, mean=21.589, std=10.742
+2025-07-06 19:19:28,941 - __main__ - INFO -    Raw data sample (first 10): [0.0, 0.0, 0.0, 0.0, 18.027759552001953, 17.0, 19.41649055480957, 16.278820037841797, 18.027759552001953, 22.360679626464844]
+2025-07-06 19:19:28,941 - __main__ - INFO -    Non-zero values: 1789/2048 (87.4%)
+2025-07-06 19:19:28,942 - __main__ - INFO - 🔍 PADDING: Added 168952 zeros to reach expected size 171000
+2025-07-06 19:19:28,942 - __main__ - INFO - 🔍 RESHAPE: Successfully reshaped to (1, 3, 114, 500)
+2025-07-06 19:19:28,942 - __main__ - INFO - 🔍 PRE-NORM STATS: min=0.000, max=39.623, mean=0.259, std=2.626
+2025-07-06 19:19:28,943 - __main__ - INFO - 🔧 ESP32-ADAPTED NORMALIZATION: (x - 22.0) / 11.0
+2025-07-06 19:19:28,943 - __main__ - INFO - 🔍 POST-NORM STATS: min=-2.000, max=1.602, mean=-1.976, std=0.239
+2025-07-06 19:19:28,943 - __main__ - INFO - 🔍 FINAL TENSOR:
+2025-07-06 19:19:28,943 - __main__ - INFO -    Shape: torch.Size([1, 3, 114, 500])
+2025-07-06 19:19:28,943 - __main__ - INFO -    Device: cpu
+2025-07-06 19:19:28,943 - __main__ - INFO -    Dtype: torch.float32
+2025-07-06 19:19:28,944 - __main__ - INFO -    Contains NaN: False
+2025-07-06 19:19:28,944 - __main__ - INFO -    Contains Inf: False
+2025-07-06 19:19:28,944 - __main__ - INFO -    Min/Max/Mean: -2.000/1.602/-1.976
+2025-07-06 19:19:28,944 - __main__ - INFO - 🔍 MODEL INPUT ANALYSIS:
+2025-07-06 19:19:28,944 - __main__ - INFO -    Input tensor shape: torch.Size([1, 3, 114, 500])
+2025-07-06 19:19:28,944 - __main__ - INFO -    Input tensor device: cpu
+2025-07-06 19:19:28,944 - __main__ - INFO -    Input tensor stats: min=-2.000, max=1.602, mean=-1.976
+2025-07-06 19:19:28,945 - __main__ - INFO - 🔍 FORWARD PASS ANALYSIS:
+2025-07-06 19:19:28,945 - __main__ - INFO -    Input shape: torch.Size([1, 3, 114, 500]), stats: min=-2.000, max=1.602, mean=-1.976
+2025-07-06 19:19:28,951 - __main__ - INFO -    Model forward pass completed
+2025-07-06 19:19:28,951 - __main__ - INFO -    Raw logits: shape=torch.Size([1, 6]), values=[0.8834574818611145, 1.3744360208511353, 1.297174334526062, -0.9684092402458191, -1.1564900875091553, -4.348168849945068]
+2025-07-06 19:19:28,951 - __main__ - INFO -    Probabilities: [0.2252928465604782, 0.36810919642448425, 0.3407393991947174, 0.03535834699869156, 0.029296070337295532, 0.0012041511945426464]
+2025-07-06 19:19:28,951 - __main__ - INFO - 🔍 PREDICTION ANALYSIS:
+2025-07-06 19:19:28,951 - __main__ - INFO -    Predicted class: 1 (circle)
+2025-07-06 19:19:28,951 - __main__ - INFO -    Confidence: 0.368109
+2025-07-06 19:19:28,951 - __main__ - INFO -    All probabilities: {'box': 0.2252928465604782, 'circle': 0.36810919642448425, 'clean': 0.3407393991947174, 'fall': 0.03535834699869156, 'run': 0.029296070337295532, 'walk': 0.0012041511945426464}
+2025-07-06 19:19:28,951 - __main__ - INFO -    Probability distribution analysis:
+2025-07-06 19:19:28,951 - __main__ - INFO -      Standard deviation: 0.151552
+2025-07-06 19:19:28,951 - __main__ - INFO -      Range (max-min): 0.366905
+2025-07-06 19:19:28,951 - __main__ - INFO -      Entropy: 1.300192
+2025-07-06 19:19:28,951 - __main__ - INFO - 🎯 INFERENCE #15: circle (confidence: 0.368, std: 0.1516)
+2025-07-06 19:19:28,952 - werkzeug - INFO - 192.168.29.131 - - [06/Jul/2025 19:19:28] "POST /api/v1/inference HTTP/1.1" 200 -
+2025-07-06 19:19:51,029 - __main__ - INFO - Received CSI data from device 588C81420A2C: 2048 samples
+2025-07-06 19:19:51,031 - __main__ - INFO - 🔍 RAW DATA ANALYSIS:
+2025-07-06 19:19:51,031 - __main__ - INFO -    Input type: <class 'list'>
+2025-07-06 19:19:51,031 - __main__ - INFO -    Input length: 2048
+2025-07-06 19:19:51,031 - __main__ - INFO -    Raw data stats: min=0.000, max=40.013, mean=21.299, std=10.787
+2025-07-06 19:19:51,031 - __main__ - INFO -    Raw data sample (first 10): [0.0, 0.0, 0.0, 0.0, 16.12451934814453, 17.464250564575195, 16.492420196533203, 16.12451934814453, 15.620499610900879, 17.492860794067383]
+2025-07-06 19:19:51,031 - __main__ - INFO -    Non-zero values: 1788/2048 (87.3%)
+2025-07-06 19:19:51,032 - __main__ - INFO - 🔍 PADDING: Added 168952 zeros to reach expected size 171000
+2025-07-06 19:19:51,032 - __main__ - INFO - 🔍 RESHAPE: Successfully reshaped to (1, 3, 114, 500)
+2025-07-06 19:19:51,033 - __main__ - INFO - 🔍 PRE-NORM STATS: min=0.000, max=40.013, mean=0.255, std=2.600
+2025-07-06 19:19:51,033 - __main__ - INFO - 🔧 ESP32-ADAPTED NORMALIZATION: (x - 22.0) / 11.0
+2025-07-06 19:19:51,033 - __main__ - INFO - 🔍 POST-NORM STATS: min=-2.000, max=1.638, mean=-1.977, std=0.236
+2025-07-06 19:19:51,034 - __main__ - INFO - 🔍 FINAL TENSOR:
+2025-07-06 19:19:51,034 - __main__ - INFO -    Shape: torch.Size([1, 3, 114, 500])
+2025-07-06 19:19:51,034 - __main__ - INFO -    Device: cpu
+2025-07-06 19:19:51,034 - __main__ - INFO -    Dtype: torch.float32
+2025-07-06 19:19:51,034 - __main__ - INFO -    Contains NaN: False
+2025-07-06 19:19:51,035 - __main__ - INFO -    Contains Inf: False
+2025-07-06 19:19:51,035 - __main__ - INFO -    Min/Max/Mean: -2.000/1.638/-1.977
+2025-07-06 19:19:51,035 - __main__ - INFO - 🔍 MODEL STATE ANALYSIS:
+2025-07-06 19:19:51,035 - __main__ - INFO -    Model training mode: False
+2025-07-06 19:19:51,035 - __main__ - INFO -    Model device: cpu
+2025-07-06 19:19:51,036 - __main__ - INFO -    Number of parameters: 11184218
+2025-07-06 19:19:51,036 - __main__ - INFO -    First conv layer weights shape: torch.Size([64, 3, 7, 7])
+2025-07-06 19:19:51,036 - __main__ - INFO -    First conv weights stats: min=-0.105964, max=0.100484, mean=-0.001615
+2025-07-06 19:19:51,036 - __main__ - INFO -    First conv weights std: 0.048306
+2025-07-06 19:19:51,036 - __main__ - INFO -    Final FC layer weights shape: torch.Size([6, 512])
+2025-07-06 19:19:51,036 - __main__ - INFO -    Final FC weights stats: min=-0.068262, max=0.048063, mean=0.000073
+2025-07-06 19:19:51,036 - __main__ - INFO - 🔍 MODEL INPUT ANALYSIS:
+2025-07-06 19:19:51,036 - __main__ - INFO -    Input tensor shape: torch.Size([1, 3, 114, 500])
+2025-07-06 19:19:51,036 - __main__ - INFO -    Input tensor device: cpu
+2025-07-06 19:19:51,036 - __main__ - INFO -    Input tensor stats: min=-2.000, max=1.638, mean=-1.977
+2025-07-06 19:19:51,037 - __main__ - INFO - 🔍 FORWARD PASS ANALYSIS:
+2025-07-06 19:19:51,037 - __main__ - INFO -    Input shape: torch.Size([1, 3, 114, 500]), stats: min=-2.000, max=1.638, mean=-1.977
+2025-07-06 19:19:51,049 - __main__ - INFO -    Model forward pass completed
+2025-07-06 19:19:51,049 - __main__ - INFO -    Raw logits: shape=torch.Size([1, 6]), values=[0.8754172921180725, 1.3686087131500244, 1.310408115386963, -0.9689499735832214, -1.1497235298156738, -4.354249477386475]
+2025-07-06 19:19:51,049 - __main__ - INFO -    Probabilities: [0.22331704199314117, 0.365689218044281, 0.34501340985298157, 0.03531207889318466, 0.02947232313454151, 0.0011959315743297338]
+2025-07-06 19:19:51,050 - __main__ - INFO - 🔍 PREDICTION ANALYSIS:
+2025-07-06 19:19:51,050 - __main__ - INFO -    Predicted class: 1 (circle)
+2025-07-06 19:19:51,050 - __main__ - INFO -    Confidence: 0.365689
+2025-07-06 19:19:51,050 - __main__ - INFO -    All probabilities: {'box': 0.22331704199314117, 'circle': 0.365689218044281, 'clean': 0.34501340985298157, 'fall': 0.03531207889318466, 'run': 0.02947232313454151, 'walk': 0.0011959315743297338}
+2025-07-06 19:19:51,050 - __main__ - INFO -    Probability distribution analysis:
+2025-07-06 19:19:51,050 - __main__ - INFO -      Standard deviation: 0.151703
+2025-07-06 19:19:51,050 - __main__ - INFO -      Range (max-min): 0.364493
+2025-07-06 19:19:51,050 - __main__ - INFO -      Entropy: 1.299799
+2025-07-06 19:19:51,050 - __main__ - INFO - 🎯 INFERENCE #16: circle (confidence: 0.366, std: 0.1517)
+2025-07-06 19:19:51,050 - werkzeug - INFO - 192.168.29.131 - - [06/Jul/2025 19:19:51] "POST /api/v1/inference HTTP/1.1" 200 -
+2025-07-06 19:20:24,326 - __main__ - INFO - Received CSI data from device 588C81420A2C: 2048 samples
+2025-07-06 19:20:24,327 - __main__ - INFO - 🔍 RAW DATA ANALYSIS:
+2025-07-06 19:20:24,327 - __main__ - INFO -    Input type: <class 'list'>
+2025-07-06 19:20:24,327 - __main__ - INFO -    Input length: 2048
+2025-07-06 19:20:24,327 - __main__ - INFO -    Raw data stats: min=0.000, max=41.110, mean=20.839, std=10.487
+2025-07-06 19:20:24,327 - __main__ - INFO -    Raw data sample (first 10): [0.0, 0.0, 0.0, 0.0, 17.464250564575195, 16.15549087524414, 18.384780883789062, 18.027759552001953, 18.6010799407959, 20.518280029296875]
+2025-07-06 19:20:24,327 - __main__ - INFO -    Non-zero values: 1790/2048 (87.4%)
+2025-07-06 19:20:24,327 - __main__ - INFO - 🔍 PADDING: Added 168952 zeros to reach expected size 171000
+2025-07-06 19:20:24,327 - __main__ - INFO - 🔍 RESHAPE: Successfully reshaped to (1, 3, 114, 500)
+2025-07-06 19:20:24,327 - __main__ - INFO - 🔍 PRE-NORM STATS: min=0.000, max=41.110, mean=0.250, std=2.541
+2025-07-06 19:20:24,327 - __main__ - INFO - 🔧 ESP32-ADAPTED NORMALIZATION: (x - 22.0) / 11.0
+2025-07-06 19:20:24,328 - __main__ - INFO - 🔍 POST-NORM STATS: min=-2.000, max=1.737, mean=-1.977, std=0.231
+2025-07-06 19:20:24,328 - __main__ - INFO - 🔍 FINAL TENSOR:
+2025-07-06 19:20:24,328 - __main__ - INFO -    Shape: torch.Size([1, 3, 114, 500])
+2025-07-06 19:20:24,328 - __main__ - INFO -    Device: cpu
+2025-07-06 19:20:24,328 - __main__ - INFO -    Dtype: torch.float32
+2025-07-06 19:20:24,328 - __main__ - INFO -    Contains NaN: False
+2025-07-06 19:20:24,328 - __main__ - INFO -    Contains Inf: False
+2025-07-06 19:20:24,328 - __main__ - INFO -    Min/Max/Mean: -2.000/1.737/-1.977
+2025-07-06 19:20:24,329 - __main__ - INFO - 🔍 MODEL INPUT ANALYSIS:
+2025-07-06 19:20:24,329 - __main__ - INFO -    Input tensor shape: torch.Size([1, 3, 114, 500])
+2025-07-06 19:20:24,329 - __main__ - INFO -    Input tensor device: cpu
+2025-07-06 19:20:24,329 - __main__ - INFO -    Input tensor stats: min=-2.000, max=1.737, mean=-1.977
+2025-07-06 19:20:24,330 - __main__ - INFO - 🔍 FORWARD PASS ANALYSIS:
+2025-07-06 19:20:24,330 - __main__ - INFO -    Input shape: torch.Size([1, 3, 114, 500]), stats: min=-2.000, max=1.737, mean=-1.977
+2025-07-06 19:20:24,334 - __main__ - INFO -    Model forward pass completed
+2025-07-06 19:20:24,334 - __main__ - INFO -    Raw logits: shape=torch.Size([1, 6]), values=[0.8832430243492126, 1.3840749263763428, 1.2882485389709473, -0.9707586169242859, -1.1593021154403687, -4.347900390625]
+2025-07-06 19:20:24,334 - __main__ - INFO -    Probabilities: [0.2251715064048767, 0.37155401706695557, 0.33760204911231995, 0.03526392951607704, 0.029204340651631355, 0.0012040834408253431]
+2025-07-06 19:20:24,334 - __main__ - INFO - 🔍 PREDICTION ANALYSIS:
+2025-07-06 19:20:24,334 - __main__ - INFO -    Predicted class: 1 (circle)
+2025-07-06 19:20:24,334 - __main__ - INFO -    Confidence: 0.371554
+2025-07-06 19:20:24,335 - __main__ - INFO -    All probabilities: {'box': 0.2251715064048767, 'circle': 0.37155401706695557, 'clean': 0.33760204911231995, 'fall': 0.03526392951607704, 'run': 0.029204340651631355, 'walk': 0.0012040834408253431}
+2025-07-06 19:20:24,335 - __main__ - INFO -    Probability distribution analysis:
+2025-07-06 19:20:24,335 - __main__ - INFO -      Standard deviation: 0.151746
+2025-07-06 19:20:24,335 - __main__ - INFO -      Range (max-min): 0.370350
+2025-07-06 19:20:24,335 - __main__ - INFO -      Entropy: 1.299405
+2025-07-06 19:20:24,335 - __main__ - INFO - 🎯 INFERENCE #17: circle (confidence: 0.372, std: 0.1517)
+2025-07-06 19:20:24,335 - werkzeug - INFO - 192.168.29.131 - - [06/Jul/2025 19:20:24] "POST /api/v1/inference HTTP/1.1" 200 -
+2025-07-06 19:20:47,872 - __main__ - INFO - Received CSI data from device 588C81420A2C: 2048 samples
+2025-07-06 19:20:47,873 - __main__ - INFO - 🔍 RAW DATA ANALYSIS:
+2025-07-06 19:20:47,873 - __main__ - INFO -    Input type: <class 'list'>
+2025-07-06 19:20:47,873 - __main__ - INFO -    Input length: 2048
+2025-07-06 19:20:47,874 - __main__ - INFO -    Raw data stats: min=0.000, max=42.953, mean=21.541, std=10.800
+2025-07-06 19:20:47,874 - __main__ - INFO -    Raw data sample (first 10): [0.0, 0.0, 0.0, 0.0, 15.556349754333496, 15.0, 17.20465087890625, 18.357559204101562, 16.552949905395508, 17.088010787963867]
+2025-07-06 19:20:47,874 - __main__ - INFO -    Non-zero values: 1791/2048 (87.5%)
+2025-07-06 19:20:47,874 - __main__ - INFO - 🔍 PADDING: Added 168952 zeros to reach expected size 171000
+2025-07-06 19:20:47,874 - __main__ - INFO - 🔍 RESHAPE: Successfully reshaped to (1, 3, 114, 500)
+2025-07-06 19:20:47,875 - __main__ - INFO - 🔍 PRE-NORM STATS: min=0.000, max=42.953, mean=0.258, std=2.624
+2025-07-06 19:20:47,875 - __main__ - INFO - 🔧 ESP32-ADAPTED NORMALIZATION: (x - 22.0) / 11.0
+2025-07-06 19:20:47,876 - __main__ - INFO - 🔍 POST-NORM STATS: min=-2.000, max=1.905, mean=-1.977, std=0.239
+2025-07-06 19:20:47,876 - __main__ - INFO - 🔍 FINAL TENSOR:
+2025-07-06 19:20:47,876 - __main__ - INFO -    Shape: torch.Size([1, 3, 114, 500])
+2025-07-06 19:20:47,876 - __main__ - INFO -    Device: cpu
+2025-07-06 19:20:47,876 - __main__ - INFO -    Dtype: torch.float32
+2025-07-06 19:20:47,876 - __main__ - INFO -    Contains NaN: False
+2025-07-06 19:20:47,877 - __main__ - INFO -    Contains Inf: False
+2025-07-06 19:20:47,877 - __main__ - INFO -    Min/Max/Mean: -2.000/1.905/-1.977
+2025-07-06 19:20:47,877 - __main__ - INFO - 🔍 MODEL INPUT ANALYSIS:
+2025-07-06 19:20:47,877 - __main__ - INFO -    Input tensor shape: torch.Size([1, 3, 114, 500])
+2025-07-06 19:20:47,877 - __main__ - INFO -    Input tensor device: cpu
+2025-07-06 19:20:47,877 - __main__ - INFO -    Input tensor stats: min=-2.000, max=1.905, mean=-1.977
+2025-07-06 19:20:47,878 - __main__ - INFO - 🔍 FORWARD PASS ANALYSIS:
+2025-07-06 19:20:47,878 - __main__ - INFO -    Input shape: torch.Size([1, 3, 114, 500]), stats: min=-2.000, max=1.905, mean=-1.977
+2025-07-06 19:20:47,890 - __main__ - INFO -    Model forward pass completed
+2025-07-06 19:20:47,890 - __main__ - INFO -    Raw logits: shape=torch.Size([1, 6]), values=[0.8827576637268066, 1.3849093914031982, 1.2867807149887085, -0.970600426197052, -1.1595271825790405, -4.347134113311768]
+2025-07-06 19:20:47,890 - __main__ - INFO -    Probabilities: [0.22512851655483246, 0.3719736933708191, 0.3372061550617218, 0.03527989983558655, 0.02920636534690857, 0.0012053619138896465]
+2025-07-06 19:20:47,890 - __main__ - INFO - 🔍 PREDICTION ANALYSIS:
+2025-07-06 19:20:47,890 - __main__ - INFO -    Predicted class: 1 (circle)
+2025-07-06 19:20:47,890 - __main__ - INFO -    Confidence: 0.371974
+2025-07-06 19:20:47,890 - __main__ - INFO -    All probabilities: {'box': 0.22512851655483246, 'circle': 0.3719736933708191, 'clean': 0.3372061550617218, 'fall': 0.03527989983558655, 'run': 0.02920636534690857, 'walk': 0.0012053619138896465}
+2025-07-06 19:20:47,890 - __main__ - INFO -    Probability distribution analysis:
+2025-07-06 19:20:47,890 - __main__ - INFO -      Standard deviation: 0.151761
+2025-07-06 19:20:47,890 - __main__ - INFO -      Range (max-min): 0.370768
+2025-07-06 19:20:47,891 - __main__ - INFO -      Entropy: 1.299395
+2025-07-06 19:20:47,891 - __main__ - INFO - 🎯 INFERENCE #18: circle (confidence: 0.372, std: 0.1518)
+2025-07-06 19:20:47,891 - werkzeug - INFO - 192.168.29.131 - - [06/Jul/2025 19:20:47] "POST /api/v1/inference HTTP/1.1" 200 -
+2025-07-06 19:21:08,137 - __main__ - INFO - Received CSI data from device 588C81420A2C: 2048 samples
+2025-07-06 19:21:08,138 - __main__ - INFO - 🔍 RAW DATA ANALYSIS:
+2025-07-06 19:21:08,138 - __main__ - INFO -    Input type: <class 'list'>
+2025-07-06 19:21:08,138 - __main__ - INFO -    Input length: 2048
+2025-07-06 19:21:08,138 - __main__ - INFO -    Raw data stats: min=0.000, max=40.000, mean=20.628, std=10.583
+2025-07-06 19:21:08,138 - __main__ - INFO -    Raw data sample (first 10): [0.0, 0.0, 0.0, 0.0, 2.0, 1.0, 19.646879196166992, 18.68153953552246, 19.41649055480957, 19.235380172729492]
+2025-07-06 19:21:08,139 - __main__ - INFO -    Non-zero values: 1789/2048 (87.4%)
+2025-07-06 19:21:08,139 - __main__ - INFO - 🔍 PADDING: Added 168952 zeros to reach expected size 171000
+2025-07-06 19:21:08,139 - __main__ - INFO - 🔍 RESHAPE: Successfully reshaped to (1, 3, 114, 500)
+2025-07-06 19:21:08,140 - __main__ - INFO - 🔍 PRE-NORM STATS: min=0.000, max=40.000, mean=0.247, std=2.525
+2025-07-06 19:21:08,141 - __main__ - INFO - 🔧 ESP32-ADAPTED NORMALIZATION: (x - 22.0) / 11.0
+2025-07-06 19:21:08,142 - __main__ - INFO - 🔍 POST-NORM STATS: min=-2.000, max=1.636, mean=-1.978, std=0.230
+2025-07-06 19:21:08,142 - __main__ - INFO - 🔍 FINAL TENSOR:
+2025-07-06 19:21:08,142 - __main__ - INFO -    Shape: torch.Size([1, 3, 114, 500])
+2025-07-06 19:21:08,142 - __main__ - INFO -    Device: cpu
+2025-07-06 19:21:08,142 - __main__ - INFO -    Dtype: torch.float32
+2025-07-06 19:21:08,143 - __main__ - INFO -    Contains NaN: False
+2025-07-06 19:21:08,143 - __main__ - INFO -    Contains Inf: False
+2025-07-06 19:21:08,143 - __main__ - INFO -    Min/Max/Mean: -2.000/1.636/-1.978
+2025-07-06 19:21:08,144 - __main__ - INFO - 🔍 MODEL INPUT ANALYSIS:
+2025-07-06 19:21:08,144 - __main__ - INFO -    Input tensor shape: torch.Size([1, 3, 114, 500])
+2025-07-06 19:21:08,144 - __main__ - INFO -    Input tensor device: cpu
+2025-07-06 19:21:08,144 - __main__ - INFO -    Input tensor stats: min=-2.000, max=1.636, mean=-1.978
+2025-07-06 19:21:08,144 - __main__ - INFO - 🔍 FORWARD PASS ANALYSIS:
+2025-07-06 19:21:08,145 - __main__ - INFO -    Input shape: torch.Size([1, 3, 114, 500]), stats: min=-2.000, max=1.636, mean=-1.978
+2025-07-06 19:21:08,158 - __main__ - INFO -    Model forward pass completed
+2025-07-06 19:21:08,159 - __main__ - INFO -    Raw logits: shape=torch.Size([1, 6]), values=[0.8783242106437683, 1.3719208240509033, 1.3048720359802246, -0.9697410464286804, -1.1527118682861328, -4.351907730102539]
+2025-07-06 19:21:08,159 - __main__ - INFO -    Probabilities: [0.22400175034999847, 0.3669591248035431, 0.3431616723537445, 0.03528960794210434, 0.029388919472694397, 0.0011989212362095714]
+2025-07-06 19:21:08,159 - __main__ - INFO - 🔍 PREDICTION ANALYSIS:
+2025-07-06 19:21:08,159 - __main__ - INFO -    Predicted class: 1 (circle)
+2025-07-06 19:21:08,159 - __main__ - INFO -    Confidence: 0.366959
+2025-07-06 19:21:08,159 - __main__ - INFO -    All probabilities: {'box': 0.22400175034999847, 'circle': 0.3669591248035431, 'clean': 0.3431616723537445, 'fall': 0.03528960794210434, 'run': 0.029388919472694397, 'walk': 0.0011989212362095714}
+2025-07-06 19:21:08,159 - __main__ - INFO -    Probability distribution analysis:
+2025-07-06 19:21:08,159 - __main__ - INFO -      Standard deviation: 0.151679
+2025-07-06 19:21:08,159 - __main__ - INFO -      Range (max-min): 0.365760
+2025-07-06 19:21:08,159 - __main__ - INFO -      Entropy: 1.299775
+2025-07-06 19:21:08,159 - __main__ - INFO - 🎯 INFERENCE #19: circle (confidence: 0.367, std: 0.1517)
+2025-07-06 19:21:08,160 - werkzeug - INFO - 192.168.29.131 - - [06/Jul/2025 19:21:08] "POST /api/v1/inference HTTP/1.1" 200 -
+2025-07-06 19:21:28,034 - __main__ - INFO - Received CSI data from device 588C81420A2C: 2048 samples
+2025-07-06 19:21:28,035 - __main__ - INFO - 🔍 RAW DATA ANALYSIS:
+2025-07-06 19:21:28,035 - __main__ - INFO -    Input type: <class 'list'>
+2025-07-06 19:21:28,035 - __main__ - INFO -    Input length: 2048
+2025-07-06 19:21:28,036 - __main__ - INFO -    Raw data stats: min=0.000, max=39.623, mean=20.924, std=10.684
+2025-07-06 19:21:28,036 - __main__ - INFO -    Raw data sample (first 10): [0.0, 0.0, 0.0, 0.0, 15.524169921875, 17.464250564575195, 17.088010787963867, 19.646879196166992, 22.135940551757812, 17.888540267944336]
+2025-07-06 19:21:28,036 - __main__ - INFO -    Non-zero values: 1787/2048 (87.3%)
+2025-07-06 19:21:28,036 - __main__ - INFO - 🔍 PADDING: Added 168952 zeros to reach expected size 171000
+2025-07-06 19:21:28,036 - __main__ - INFO - 🔍 RESHAPE: Successfully reshaped to (1, 3, 114, 500)
+2025-07-06 19:21:28,037 - __main__ - INFO - 🔍 PRE-NORM STATS: min=0.000, max=39.623, mean=0.251, std=2.559
+2025-07-06 19:21:28,037 - __main__ - INFO - 🔧 ESP32-ADAPTED NORMALIZATION: (x - 22.0) / 11.0
+2025-07-06 19:21:28,038 - __main__ - INFO - 🔍 POST-NORM STATS: min=-2.000, max=1.602, mean=-1.977, std=0.233
+2025-07-06 19:21:28,039 - __main__ - INFO - 🔍 FINAL TENSOR:
+2025-07-06 19:21:28,039 - __main__ - INFO -    Shape: torch.Size([1, 3, 114, 500])
+2025-07-06 19:21:28,039 - __main__ - INFO -    Device: cpu
+2025-07-06 19:21:28,039 - __main__ - INFO -    Dtype: torch.float32
+2025-07-06 19:21:28,040 - __main__ - INFO -    Contains NaN: False
+2025-07-06 19:21:28,041 - __main__ - INFO -    Contains Inf: False
+2025-07-06 19:21:28,041 - __main__ - INFO -    Min/Max/Mean: -2.000/1.602/-1.977
+2025-07-06 19:21:28,041 - __main__ - INFO - 🔍 MODEL INPUT ANALYSIS:
+2025-07-06 19:21:28,041 - __main__ - INFO -    Input tensor shape: torch.Size([1, 3, 114, 500])
+2025-07-06 19:21:28,041 - __main__ - INFO -    Input tensor device: cpu
+2025-07-06 19:21:28,042 - __main__ - INFO -    Input tensor stats: min=-2.000, max=1.602, mean=-1.977
+2025-07-06 19:21:28,043 - __main__ - INFO - 🔍 FORWARD PASS ANALYSIS:
+2025-07-06 19:21:28,043 - __main__ - INFO -    Input shape: torch.Size([1, 3, 114, 500]), stats: min=-2.000, max=1.602, mean=-1.977
+2025-07-06 19:21:28,079 - __main__ - INFO -    Model forward pass completed
+2025-07-06 19:21:28,080 - __main__ - INFO -    Raw logits: shape=torch.Size([1, 6]), values=[0.8858853578567505, 1.3778438568115234, 1.2912280559539795, -0.9670560956001282, -1.1593389511108398, -4.346916675567627]
+2025-07-06 19:21:28,080 - __main__ - INFO -    Probabilities: [0.2258969098329544, 0.36945807933807373, 0.3388039171695709, 0.03541506826877594, 0.029220031574368477, 0.001205960987135768]
+2025-07-06 19:21:28,080 - __main__ - INFO - 🔍 PREDICTION ANALYSIS:
+2025-07-06 19:21:28,080 - __main__ - INFO -    Predicted class: 1 (circle)
+2025-07-06 19:21:28,080 - __main__ - INFO -    Confidence: 0.369458
+2025-07-06 19:21:28,080 - __main__ - INFO -    All probabilities: {'box': 0.2258969098329544, 'circle': 0.36945807933807373, 'clean': 0.3388039171695709, 'fall': 0.03541506826877594, 'run': 0.029220031574368477, 'walk': 0.001205960987135768}
+2025-07-06 19:21:28,080 - __main__ - INFO -    Probability distribution analysis:
+2025-07-06 19:21:28,080 - __main__ - INFO -      Standard deviation: 0.151525
+2025-07-06 19:21:28,080 - __main__ - INFO -      Range (max-min): 0.368252
+2025-07-06 19:21:28,080 - __main__ - INFO -      Entropy: 1.300281
+2025-07-06 19:21:28,080 - __main__ - INFO - 🎯 INFERENCE #20: circle (confidence: 0.369, std: 0.1515)
+2025-07-06 19:21:28,081 - werkzeug - INFO - 192.168.29.131 - - [06/Jul/2025 19:21:28] "POST /api/v1/inference HTTP/1.1" 200 -
+2025-07-06 19:21:50,984 - __main__ - INFO - Received CSI data from device 588C81420A2C: 2048 samples
+2025-07-06 19:21:50,984 - __main__ - INFO - 🔍 RAW DATA ANALYSIS:
+2025-07-06 19:21:50,984 - __main__ - INFO -    Input type: <class 'list'>
+2025-07-06 19:21:50,984 - __main__ - INFO -    Input length: 2048
+2025-07-06 19:21:50,984 - __main__ - INFO -    Raw data stats: min=0.000, max=40.719, mean=21.188, std=10.920
+2025-07-06 19:21:50,984 - __main__ - INFO -    Raw data sample (first 10): [0.0, 0.0, 0.0, 0.0, 15.620499610900879, 14.866069793701172, 15.556349754333496, 17.20465087890625, 14.866069793701172, 19.849430084228516]
+2025-07-06 19:21:50,984 - __main__ - INFO -    Non-zero values: 1787/2048 (87.3%)
+2025-07-06 19:21:50,985 - __main__ - INFO - 🔍 PADDING: Added 168952 zeros to reach expected size 171000
+2025-07-06 19:21:50,985 - __main__ - INFO - 🔍 RESHAPE: Successfully reshaped to (1, 3, 114, 500)
+2025-07-06 19:21:50,985 - __main__ - INFO - 🔍 PRE-NORM STATS: min=0.000, max=40.719, mean=0.254, std=2.596
+2025-07-06 19:21:50,985 - __main__ - INFO - 🔧 ESP32-ADAPTED NORMALIZATION: (x - 22.0) / 11.0
+2025-07-06 19:21:50,986 - __main__ - INFO - 🔍 POST-NORM STATS: min=-2.000, max=1.702, mean=-1.977, std=0.236
+2025-07-06 19:21:50,986 - __main__ - INFO - 🔍 FINAL TENSOR:
+2025-07-06 19:21:50,986 - __main__ - INFO -    Shape: torch.Size([1, 3, 114, 500])
+2025-07-06 19:21:50,986 - __main__ - INFO -    Device: cpu
+2025-07-06 19:21:50,986 - __main__ - INFO -    Dtype: torch.float32
+2025-07-06 19:21:50,986 - __main__ - INFO -    Contains NaN: False
+2025-07-06 19:21:50,987 - __main__ - INFO -    Contains Inf: False
+2025-07-06 19:21:50,987 - __main__ - INFO -    Min/Max/Mean: -2.000/1.702/-1.977
+2025-07-06 19:21:50,987 - __main__ - INFO - 🔍 MODEL STATE ANALYSIS:
+2025-07-06 19:21:50,987 - __main__ - INFO -    Model training mode: False
+2025-07-06 19:21:50,988 - __main__ - INFO -    Model device: cpu
+2025-07-06 19:21:50,988 - __main__ - INFO -    Number of parameters: 11184218
+2025-07-06 19:21:50,988 - __main__ - INFO -    First conv layer weights shape: torch.Size([64, 3, 7, 7])
+2025-07-06 19:21:50,988 - __main__ - INFO -    First conv weights stats: min=-0.105964, max=0.100484, mean=-0.001615
+2025-07-06 19:21:50,988 - __main__ - INFO -    First conv weights std: 0.048306
+2025-07-06 19:21:50,988 - __main__ - INFO -    Final FC layer weights shape: torch.Size([6, 512])
+2025-07-06 19:21:50,988 - __main__ - INFO -    Final FC weights stats: min=-0.068262, max=0.048063, mean=0.000073
+2025-07-06 19:21:50,988 - __main__ - INFO - 🔍 MODEL INPUT ANALYSIS:
+2025-07-06 19:21:50,988 - __main__ - INFO -    Input tensor shape: torch.Size([1, 3, 114, 500])
+2025-07-06 19:21:50,988 - __main__ - INFO -    Input tensor device: cpu
+2025-07-06 19:21:50,988 - __main__ - INFO -    Input tensor stats: min=-2.000, max=1.702, mean=-1.977
+2025-07-06 19:21:50,989 - __main__ - INFO - 🔍 FORWARD PASS ANALYSIS:
+2025-07-06 19:21:50,989 - __main__ - INFO -    Input shape: torch.Size([1, 3, 114, 500]), stats: min=-2.000, max=1.702, mean=-1.977
+2025-07-06 19:21:50,995 - __main__ - INFO -    Model forward pass completed
+2025-07-06 19:21:50,995 - __main__ - INFO -    Raw logits: shape=torch.Size([1, 6]), values=[0.8815188407897949, 1.3741551637649536, 1.2987310886383057, -0.9683104157447815, -1.1553568840026855, -4.3491363525390625]
+2025-07-06 19:21:50,995 - __main__ - INFO -    Probabilities: [0.22485047578811646, 0.3679959774017334, 0.3412611186504364, 0.03536088764667511, 0.02932850830256939, 0.0012029545614495873]
+2025-07-06 19:21:50,995 - __main__ - INFO - 🔍 PREDICTION ANALYSIS:
+2025-07-06 19:21:50,995 - __main__ - INFO -    Predicted class: 1 (circle)
+2025-07-06 19:21:50,995 - __main__ - INFO -    Confidence: 0.367996
+2025-07-06 19:21:50,995 - __main__ - INFO -    All probabilities: {'box': 0.22485047578811646, 'circle': 0.3679959774017334, 'clean': 0.3412611186504364, 'fall': 0.03536088764667511, 'run': 0.02932850830256939, 'walk': 0.0012029545614495873}
+2025-07-06 19:21:50,996 - __main__ - INFO -    Probability distribution analysis:
+2025-07-06 19:21:50,996 - __main__ - INFO -      Standard deviation: 0.151593
+2025-07-06 19:21:50,996 - __main__ - INFO -      Range (max-min): 0.366793
+2025-07-06 19:21:50,996 - __main__ - INFO -      Entropy: 1.300095
+2025-07-06 19:21:50,996 - __main__ - INFO - 🎯 INFERENCE #21: circle (confidence: 0.368, std: 0.1516)
+2025-07-06 19:21:50,996 - werkzeug - INFO - 192.168.29.131 - - [06/Jul/2025 19:21:50] "POST /api/v1/inference HTTP/1.1" 200 -
+2025-07-06 19:22:17,807 - werkzeug - INFO - 192.168.29.165 - - [06/Jul/2025 19:22:17] "GET / HTTP/1.1" 200 -

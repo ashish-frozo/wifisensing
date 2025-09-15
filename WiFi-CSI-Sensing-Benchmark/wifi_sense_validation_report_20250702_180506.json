@@ -1,0 +1,13 @@
+{
+  "validation_timestamp": "20250702_180506",
+  "summary": {
+    "total_models_tested": 0,
+    "best_models": {
+      "accuracy": null,
+      "speed": null,
+      "efficiency": null,
+      "overall": null
+    }
+  },
+  "detailed_results": []
+}

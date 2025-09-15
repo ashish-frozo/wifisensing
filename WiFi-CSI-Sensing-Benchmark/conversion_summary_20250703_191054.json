@@ -1,0 +1,12 @@
+{
+  "conversion_timestamp": "2025-07-03T19:10:54.086967",
+  "original_model": "wifi_sense_NTU-Fi_HAR_LSTM_20250702_150818.pth",
+  "approach": "simplified_inference_engine",
+  "output_files": [
+    "wifi_sense_lstm.h",
+    "wifi_sense_lstm.c"
+  ],
+  "model_info": {
+    "total_params": 104838,
+    "lstm_params": {
+      "lstm.weight_ih_l0": 

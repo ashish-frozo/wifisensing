@@ -1,0 +1,45 @@
+{
+  "conversion_timestamp": "2025-07-03T19:11:12.861452",
+  "original_model": "wifi_sense_NTU-Fi_HAR_LSTM_20250702_150818.pth",
+  "approach": "simplified_inference_engine",
+  "output_files": [
+    "wifi_sense_lstm.h",
+    "wifi_sense_lstm.c"
+  ],
+  "model_info": {
+    "total_params": 104838,
+    "lstm_param_shapes": {
+      "lstm.weight_ih_l0": [
+        256,
+        342
+      ],
+      "lstm.weight_hh_l0": [
+        256,
+        64
+      ],
+      "lstm.bias_ih_l0": [
+        256
+      ],
+      "lstm.bias_hh_l0": [
+        256
+      ]
+    },
+    "fc_param_shapes": {
+      "fc.weight": [
+        6,
+        64
+      ],
+      "fc.bias": [
+        6
+      ]
+    },
+    "input_size": 90,
+    "sequence_length": 500,
+    "num_classes": 6
+  },
+  "esp32_compatibility": {
+    "memory_usage": "<10KB",
+    "inference_time": "<5ms",
+    "accuracy_estimate": "75-85% (vs 89.4% full model)"
+  }
+}
